@@ -1,0 +1,142 @@
+{
+  "kind": "synthetic_ffmpeg_baseline_not_tpu",
+  "platform": {
+    "os": "Darwin",
+    "release": "27.0.0",
+    "machine": "arm64"
+  },
+  "ffmpeg_version": "ffmpeg version 4.2.2 Copyright (c) 2000-2019 the FFmpeg developers",
+  "workload": {
+    "width": 320,
+    "height": 180,
+    "frames": 180,
+    "consumers": {
+      "classification": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        105,
+        120,
+        135,
+        150,
+        165
+      ],
+      "embedding": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        105,
+        120,
+        135,
+        150,
+        165
+      ],
+      "ocr": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150
+      ]
+    },
+    "decode_threads": 1,
+    "independent_execution": "sequential",
+    "file_cache": "warm"
+  },
+  "trials": [
+    {
+      "repeat": 0,
+      "mode": "independent",
+      "wall_seconds": 0.21854470891412348,
+      "decoded_output_frames": 540
+    },
+    {
+      "repeat": 0,
+      "mode": "shared",
+      "wall_seconds": 0.07305237499531358,
+      "decoded_output_frames": 180
+    },
+    {
+      "repeat": 1,
+      "mode": "shared",
+      "wall_seconds": 0.07487487501930445,
+      "decoded_output_frames": 180
+    },
+    {
+      "repeat": 1,
+      "mode": "independent",
+      "wall_seconds": 0.21718824992422014,
+      "decoded_output_frames": 540
+    },
+    {
+      "repeat": 2,
+      "mode": "independent",
+      "wall_seconds": 0.21658620901871473,
+      "decoded_output_frames": 540
+    },
+    {
+      "repeat": 2,
+      "mode": "shared",
+      "wall_seconds": 0.07220316689927131,
+      "decoded_output_frames": 180
+    },
+    {
+      "repeat": 3,
+      "mode": "shared",
+      "wall_seconds": 0.07268154202029109,
+      "decoded_output_frames": 180
+    },
+    {
+      "repeat": 3,
+      "mode": "independent",
+      "wall_seconds": 0.21865270799025893,
+      "decoded_output_frames": 540
+    },
+    {
+      "repeat": 4,
+      "mode": "independent",
+      "wall_seconds": 0.21741720801219344,
+      "decoded_output_frames": 540
+    },
+    {
+      "repeat": 4,
+      "mode": "shared",
+      "wall_seconds": 0.0735457909759134,
+      "decoded_output_frames": 180
+    }
+  ],
+  "median_wall_seconds": {
+    "independent": 0.21741720801219344,
+    "shared": 0.07305237499531358
+  },
+  "median_wall_ratio": 2.9761826090683714,
+  "consumer_checksums": {
+    "classification": {
+      "sha256": "9351d4a685964b728c5926e2680ce6a8474661a4994b48301ab017518e09cf93",
+      "frames": 12
+    },
+    "embedding": {
+      "sha256": "9351d4a685964b728c5926e2680ce6a8474661a4994b48301ab017518e09cf93",
+      "frames": 12
+    },
+    "ocr": {
+      "sha256": "fdd0980ac4f03ffe5c0d0f49d486466ca8288c7d6c3f428fe8bf4f6ac2799cba",
+      "frames": 6
+    }
+  },
+  "correctness": "exact checksums matched in every repeat",
+  "limitations": [
+    "Synthetic short video; aligned consumers; full sequential decoding.",
+    "Not a concurrent independent baseline, sparse GOP seeker, adaptive policy or TPU benchmark.",
+    "Wall time includes startup and Python transport/hash overhead; no CPU/memory benefit claim."
+  ]
+}
