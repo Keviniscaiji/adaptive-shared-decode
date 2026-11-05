@@ -1,6 +1,6 @@
 # Reproducing the manuscript
 
-The PDF is generated from the ACM single-column manuscript source. Four vector figures come from trial records. The anonymous review copy is manuscript.pdf. The named copy is signed.pdf, built from signed.tex. signed-source.zip includes author metadata.
+The PDF is generated from the ACM single-column manuscript source. Five vector figures come from trial records. The anonymous review copy is manuscript.pdf. The named copy is signed.pdf, built from signed.tex. signed-source.zip includes author metadata.
 
 ## Data and environment
 
@@ -24,3 +24,16 @@ The plotting command reads the archived measurements in benchmarks/. Timing vari
 ## Files for the author
 
 manuscript.pdf is the review copy. submission-source.zip contains the TeX source, BibTeX, and the figure PDFs. supplementary.zip contains executable experiment and figure scripts, the trial data and this reproduction note. The single-column anonymous setting is a preparation choice. Check the live journal portal for author identity, funding, disclosures, conflicts and article type when submitting. There has been no journal submission.
+
+## Next-use policy comparison
+
+Run `python3 scripts/next_use.py data benchmarks/next-use.json` then
+`python3 scripts/next_use_figure.py`. The first command verifies the same
+eight source hashes as the indexed experiment, generates six declared
+irregular schedules, reads each encoded variant sequentially to construct
+a pixel/PTS reference, and records 2,592 randomized real-decoder trials.
+The second reduces repetitions within each clip/condition and generates
+the vector figure and its numeric summary. Digest checks and output-count
+checks run on every trial. Next use is an isolated admission/eviction rule,
+not a build of Vidformer. CPU includes rule selection, PyAV reads and digest
+generation; re-encoding, constructing the index, and reference work are excluded.
