@@ -12,3 +12,7 @@ results/
 *.prof
 .env
 credentials*
+*.blg
+*.aux
+*.log
+*.out

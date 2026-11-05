@@ -1,0 +1,28 @@
+\subsection{Changing the random-access interval}
+A reader with a keyframe index can skip a prefix in a different GOP. To isolate this factor, we take the first eight clips in the selected order and encode their first 48 frames at 320 by 180 pixels with libx264, no B-frames, scene cuts disabled, and keyframe intervals 1, 8, or 48. We build an index of actual keyframe presentation timestamps before timing. On a miss, a reader seeks to the preceding keyframe if doing so skips at least one intervening output. Otherwise it continues forward. Both the producer and follower use this rule. For each clip and encoding we randomize the order of five configurations and three repetitions at lag six. All 360 runs reproduce the task digests of sequential independent reads of the same encoded variant. Re-encoding changes the pixels between variants, so correctness comparisons are paired within each variant.
+
+For a reader accessing independently seekable GOPs, let $k$ denote a GOP's start and $m_k$ its last requested presentation position in that GOP. Sum $m_k-k+1$ over GOPs touched by this reader. This gives the forward outputs within each visited GOP. Compute this sum once over producer requests and once over follower misses. Their sum predicts the observed emitted-frame count in all 360 runs. The rule omits seek overhead, pixel conversion and codec-internal buffering, so it predicts a work count rather than time.
+
+\begin{figure}
+\centering\includegraphics[width=.85\linewidth]{figures/gop.pdf}
+\caption{Changing only the keyframe interval and encoded variant changes which tight-pool policy saves more emitted frames. The requested positions and follower lag are fixed.}
+\Description{At keyframe intervals one and eight the earliest policy emits fewer frames than recent. At interval 48 recent emits fewer.}
+\end{figure}
+With every frame seekable, recent emits 22 frames and earliest emits 20, compared with 24 for independent readers. At interval eight, the counts become 55, 51, and 60. At interval 48, the ordering reverses: recent emits 82 and earliest emits 90, equal to independent readers. Table~\ref{tab:seekcpu} gives the CPU comparison.
+
+\begin{table}[ht]
+\caption{Median clip-paired CPU ratios under indexed seeking. The two-slot selector pays its planning CPU cost.}
+\label{tab:seekcpu}
+\centering
+\begin{tabular}{rrrrrr}
+\toprule
+GOP & Independent & Recent/2 & Earliest/2 & Selected/2 & Recent/8 \\
+\midrule
+1 & 1.000 & 0.941 & 0.848 & 0.850 & 0.516 \\
+8 & 1.000 & 0.920 & 0.899 & 0.908 & 0.517 \\
+48 & 1.000 & 0.941 & 0.984 & 0.943 & 0.514 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the fifth configuration, a planner uses the declared sequence of sampled positions and the expected lag to enumerate the missed requests under the two admission rules. It selects the rule with the smaller predicted fallback prefix sum, breaking ties in favor of recent. We execute that choice with the same real decoder and charge the planner's process CPU time. At intervals one and eight it chooses earliest; at interval 48 it chooses recent. The planning rule assumes advance knowledge of the sampling order and lag. Its observed frame count verifies the criterion under the specified trace. This experiment does not test generalization to an unannounced change in lag. Encoding uses regular access points and excludes indexing costs from the measured interval.

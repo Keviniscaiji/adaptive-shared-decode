@@ -1,0 +1,10 @@
+Dear Editors of ACM Transactions on Multimedia Computing, Communications, and Applications,
+
+Please consider “When Does Sharing a Video Decode Pay Off? Waiting, Retention, and Sequential Replay” for review. The manuscript studies a decision faced by video services that apply several analyses to one compressed asset. It measures how waiting to form a group changes CPU cost and completion time, then examines which pixels to retain when an ordered consumer lags behind.
+
+Our main result is a reversal in policy ranking. Protecting more requested frames can cause more decoder work when a late cache miss extends a forward replay. Allowing indexed seeks changes which misses matter. The paper derives an output-count prediction and checks it against software decoding on real video content with controlled keyframe intervals. The supporting artifact includes per-trial measurements, frame identity checks, input hashes and figure-generation scripts.
+
+We believe these findings are relevant to readers designing multimedia processing pipelines and resource managers.
+
+Sincerely,
+The corresponding author

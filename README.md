@@ -40,3 +40,9 @@ python3 scripts/benchmark_decode.py --repeats 3 --output /tmp/shared-decode-base
 [查重对照](docs/related-work.md) · [参考文献 BibTeX](references.bib) · [窗口实验](docs/window-results.md) · [目标期刊与投稿门槛](docs/journal.md)
 
 运行：`python3 scripts/window_experiment.py /tmp/window-trials.json`。需要 POSIX 系统、Python 和含 libx264 的 FFmpeg。不同机器上的校准与时延会不同。原始记录：[105 次运行](benchmarks/window-trials.json)。
+
+## 英文审稿稿与复现材料
+
+[论文 PDF](paper/manuscript.pdf) · [LaTeX 源文件包](paper/submission-source.zip) · [实验附件](paper/supplementary.zip) · [复现说明](paper/ARTIFACT.md) · [投稿信](paper/cover-letter.txt)
+
+论文聚焦 host 侧的解码与交付权衡。新增 480 次原始视频保留实验与 360 次 indexed-seek 实验，采用具有独立游标的两种确定性视觉操作。原始逐次结果在 benchmarks/。用给定采样与滞后选择策略是受控机制验证，不能据此声称生产 TPU 的吞吐收益。

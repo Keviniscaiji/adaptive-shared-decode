@@ -1,0 +1,7705 @@
+{
+ "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+ "av": "19.0.2",
+ "numpy": "2.5.4",
+ "inputs": {
+  "video_2900.mp4": "e08561911aeed333280d836d5ac3684b718f646075afa4150a8fb0f9f310a21a",
+  "video_11322.mp4": "ce0e2ce92600154742036294b854c94f7c80a6f9c7afae0559d0e6288131ad9b",
+  "video_1188.mp4": "f9039ed0ccbe66e4c7e6bcfc05f183157c08cd4690f31f6673a9d0fa3c3e5973",
+  "video_15.mp4": "98724f28e5fa3132c6881d2e6d7a39ab0bfc2b2e294d096f54b79d2cd91d755f",
+  "video_8578.mp4": "5349b649dc628396ee13eff7a4ad11f7738e0668f676e2f59b2eed42ad619efe",
+  "video_6737.mp4": "a8aac1a4f078ab650db37b32ff05d23c54fed036d3aca303e7c4c979c7e0f142",
+  "video_6839.mp4": "fe30a852a3b1aebf8f8f3306ee9809a93a91da30042ff88bd0b1c28a2908583e",
+  "video_4579.mp4": "8a92e386b4a13d95db7894193d48a783a75bbccace87aebb157e433d395e841e",
+  "video_7385.mp4": "9a10fa009d0bf8611ba94715465e745a6b9d8b2a063f25b3ce62c8774b637380",
+  "video_2799.mp4": "b601f4ef6b8109603975030f6f42154d8c3949068202d59e33b3b7c6e036e25b",
+  "video_4324.mp4": "57addf4fdfb9af69ded698d16d2996d5427ea64889587c13614473c67e15f0f8",
+  "video_8401.mp4": "80363176204ab4857ecfa93ef449645fef5ed1d5c1e60d58630e39f72913e47a",
+  "video_9717.mp4": "f41b9eec3e4df1f64d6bff4f02cacd06b723d206138873cff04fb4844ea2fde9",
+  "video_6837.mp4": "faf218c2178d20e9cf11add316b455ca351f1a16d3799de14e76e32a33e23fd6",
+  "video_9171.mp4": "1fccc2234a7555844d0ce6324c4fd6f85a29737b351571888e5a033e0ec8cd8e",
+  "video_7451.mp4": "87d1b390ced1ba067f2d6c69661f101f90b2f24041ea9148c3e327acc95ccaac"
+ },
+ "rows": [
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.23150320898275822,
+   "cpu": 0.23274700000000004,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2324632079107687,
+   "cpu": 0.23387500000000006,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.23271112504880875,
+   "cpu": 0.23395999999999995,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.22848233301192522,
+   "cpu": 0.22965999999999998,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.41508675005752593,
+   "cpu": 0.42020500000000016,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.5551423330325633,
+   "cpu": 0.4860120000000001,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.23159545799717307,
+   "cpu": 0.232869,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.44965479196980596,
+   "cpu": 0.45223299999999966,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.23180170892737806,
+   "cpu": 0.23277400000000004,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.23183499998413026,
+   "cpu": 0.2328859999999997,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.42112891701981425,
+   "cpu": 0.42299200000000026,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.23332845803815871,
+   "cpu": 0.2342740000000001,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.2381790829822421,
+   "cpu": 0.2364759999999997,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.23095600004307926,
+   "cpu": 0.23200299999999974,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.4221230410039425,
+   "cpu": 0.420496,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.22924404207151383,
+   "cpu": 0.23045699999999947,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.4483800419839099,
+   "cpu": 0.44981200000000054,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.4492157499771565,
+   "cpu": 0.4512830000000001,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.23093620804138482,
+   "cpu": 0.23242899999999977,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.4503428330644965,
+   "cpu": 0.4558939999999998,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.23259287502150983,
+   "cpu": 0.23378100000000046,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.4491083329776302,
+   "cpu": 0.45080100000000023,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.2311005829833448,
+   "cpu": 0.23248399999999947,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.23008066602051258,
+   "cpu": 0.23122799999999977,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.2304984590737149,
+   "cpu": 0.23156799999999933,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.23213070805650204,
+   "cpu": 0.23335400000000028,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.44960716599598527,
+   "cpu": 0.45210499999999954,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.4463685409864411,
+   "cpu": 0.4494790000000002,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.454303374979645,
+   "cpu": 0.4556810000000002,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_2900.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.230495541007258,
+   "cpu": 0.23139900000000146,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "5fbbcc2405f2e683cf3b7a56a55bf10e51446784d7d9df791f1abd2b0f4ccb20",
+    "25b2db736842a940a1efcaf5bc5106473b4cbfd159d31ecb31ddb764cf7be297"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.30146412504836917,
+   "cpu": 0.32354600000000033,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.1650670829694718,
+   "cpu": 0.1767789999999998,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.16654108406510204,
+   "cpu": 0.17744500000000052,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.1664372079540044,
+   "cpu": 0.1777540000000002,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.32582420797552913,
+   "cpu": 0.34838399999999936,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.3182334580924362,
+   "cpu": 0.3371220000000008,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.3126732090022415,
+   "cpu": 0.33243300000000175,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.3016297500580549,
+   "cpu": 0.32398300000000013,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.16411170805804431,
+   "cpu": 0.17559900000000006,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.31656004197429866,
+   "cpu": 0.33921599999999863,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.16471666598226875,
+   "cpu": 0.1765319999999999,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.16372291697189212,
+   "cpu": 0.1757249999999999,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.16637662495486438,
+   "cpu": 0.17788700000000013,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.16663220804184675,
+   "cpu": 0.17835,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.30392783298157156,
+   "cpu": 0.32523699999999955,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.16501683299429715,
+   "cpu": 0.17674399999999935,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.1629852500045672,
+   "cpu": 0.1749729999999996,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.31746195908635855,
+   "cpu": 0.3413959999999996,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.165828249999322,
+   "cpu": 0.1771779999999996,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.31815341697074473,
+   "cpu": 0.3416969999999999,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.1635845840210095,
+   "cpu": 0.17530499999999982,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.3215171250049025,
+   "cpu": 0.34526500000000127,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.16547854198142886,
+   "cpu": 0.17696499999999915,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.31386920902878046,
+   "cpu": 0.3335899999999974,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.16339349991176277,
+   "cpu": 0.17484899999999826,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.3148760419571772,
+   "cpu": 0.3388629999999999,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.162805916974321,
+   "cpu": 0.17563500000000332,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.16735470900312066,
+   "cpu": 0.17880399999999952,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.16802558302879333,
+   "cpu": 0.1792429999999996,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_11322.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.18119595909956843,
+   "cpu": 0.18551000000000073,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "76b61013a1c102e45201c01135a506bdd741706c044ff2e1feff5d57d7811fc5",
+    "54069e8b317fcab33dc5a43fc810ade38a147103e4da3759fa8cab98f4bfcf6d"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.23494524997659028,
+   "cpu": 0.24624999999999986,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.23341874999459833,
+   "cpu": 0.24459699999999884,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.42434416606556624,
+   "cpu": 0.44311400000000134,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.45684279198758304,
+   "cpu": 0.47972199999999887,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.4511538330698386,
+   "cpu": 0.473869999999998,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.23922120803035796,
+   "cpu": 0.2502120000000012,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.45779116603080183,
+   "cpu": 0.47528299999999746,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.23544291604775935,
+   "cpu": 0.2464340000000007,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.23785391706041992,
+   "cpu": 0.24842600000000203,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.46338558301795274,
+   "cpu": 0.4847520000000003,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.47389637504238635,
+   "cpu": 0.49045699999999925,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.23980520793702453,
+   "cpu": 0.24990500000000182,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.2611362909665331,
+   "cpu": 0.2592570000000016,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.23409225000068545,
+   "cpu": 0.24614599999999953,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.41709220805205405,
+   "cpu": 0.4382620000000017,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.23386708390899003,
+   "cpu": 0.2458469999999977,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.2332107500405982,
+   "cpu": 0.24501800000000173,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.23756166698876768,
+   "cpu": 0.24908900000000145,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.2332145000109449,
+   "cpu": 0.24496899999999755,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.237810832913965,
+   "cpu": 0.24933200000000255,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.4183880409691483,
+   "cpu": 0.4405510000000028,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.4540018750121817,
+   "cpu": 0.474771999999998,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.23575462505687028,
+   "cpu": 0.24760599999999755,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.45974229206331074,
+   "cpu": 0.4845600000000019,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.45771395904012024,
+   "cpu": 0.4824370000000009,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.23246587498579174,
+   "cpu": 0.24419299999999922,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.45143945899326354,
+   "cpu": 0.4747029999999981,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.23406825005076826,
+   "cpu": 0.24593600000000038,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.23531404207460582,
+   "cpu": 0.24791400000000152,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_1188.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.23557204101234674,
+   "cpu": 0.247914999999999,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "79e753720ce08d4a3577d3d987b0778e84d44b27473c1e0efeab72ab3b6ee817",
+    "2ace5e82f6dd98fdacca53b53a2134c84036133a65f80554799793cc4e621f4c"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.10732670791912824,
+   "cpu": 0.1134750000000011,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.20556258398573846,
+   "cpu": 0.21803099999999986,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.10882870899513364,
+   "cpu": 0.11479500000000087,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.10702224995475262,
+   "cpu": 0.11296199999999956,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.10473329201340675,
+   "cpu": 0.11098800000000253,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.10696141608059406,
+   "cpu": 0.11279500000000198,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.10946641699410975,
+   "cpu": 0.11631200000000064,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.10815041698515415,
+   "cpu": 0.11410100000000156,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.21172666701022536,
+   "cpu": 0.22413699999999892,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.20927358395420015,
+   "cpu": 0.21928499999999929,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.2063100830418989,
+   "cpu": 0.2180420000000005,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.10770212498027831,
+   "cpu": 0.11346400000000045,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.2095730829751119,
+   "cpu": 0.22208900000000042,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.18845725001301616,
+   "cpu": 0.200056,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.1073949160054326,
+   "cpu": 0.11317000000000021,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.20400920894462615,
+   "cpu": 0.21393799999999885,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.20956066600047052,
+   "cpu": 0.22132999999999825,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.19096962502226233,
+   "cpu": 0.20145000000000124,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.1887685840483755,
+   "cpu": 0.2002980000000001,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.10787720791995525,
+   "cpu": 0.11380600000000385,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.21063862496521324,
+   "cpu": 0.22291799999999995,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.10804587497841567,
+   "cpu": 0.11394700000000313,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.10828295804094523,
+   "cpu": 0.11422999999999917,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.10750245908275247,
+   "cpu": 0.1131639999999976,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.10584737500175834,
+   "cpu": 0.11241000000000412,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.10970366699621081,
+   "cpu": 0.11517699999999564,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.10677070892415941,
+   "cpu": 0.11251799999999434,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.10732879105489701,
+   "cpu": 0.11324100000000215,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.20406137499958277,
+   "cpu": 0.21443299999999965,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_15.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.10796091600786895,
+   "cpu": 0.11416900000000396,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "1f7fa74e2a53cc3273aa68fd58f575801ba040fb3baf06ba6e673208b54ad04b",
+    "92cc850bdc520afc9227fa30eac5cd27007b2662116a649e875a997e54d82ec2"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.11250583303626627,
+   "cpu": 0.11305400000000532,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.1116332079982385,
+   "cpu": 0.11246799999999979,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.20157300005666912,
+   "cpu": 0.20289100000000104,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.22221179108601063,
+   "cpu": 0.22320400000000262,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.217032500077039,
+   "cpu": 0.21863299999999697,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.11399970797356218,
+   "cpu": 0.11459700000000339,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.11121704103425145,
+   "cpu": 0.11194100000000162,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.11072141595650464,
+   "cpu": 0.111495000000005,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.1131940420018509,
+   "cpu": 0.11406300000000158,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.1102337910560891,
+   "cpu": 0.11097200000000385,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.11317070899531245,
+   "cpu": 0.11385800000000046,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2012128330534324,
+   "cpu": 0.20254500000000064,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.21915500005707145,
+   "cpu": 0.220247999999998,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.2172521670581773,
+   "cpu": 0.21878699999999895,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.11218208400532603,
+   "cpu": 0.11293899999999724,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.22036975005175918,
+   "cpu": 0.2216020000000043,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.11240266694221646,
+   "cpu": 0.11299000000000348,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.21933691704180092,
+   "cpu": 0.2210060000000027,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.21798804204445332,
+   "cpu": 0.21904600000000585,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.20192979206331074,
+   "cpu": 0.20321100000000314,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.112224500044249,
+   "cpu": 0.11289299999999969,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.11229962494689971,
+   "cpu": 0.11295599999999695,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.11283608304802328,
+   "cpu": 0.11344700000000074,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.1127478750422597,
+   "cpu": 0.11341699999999832,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.11365179100539535,
+   "cpu": 0.11417700000000508,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.21762699994724244,
+   "cpu": 0.21933099999999683,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.21769070904701948,
+   "cpu": 0.21934399999999954,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.11178141599521041,
+   "cpu": 0.11311500000000052,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.112916124984622,
+   "cpu": 0.1135929999999945,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_8578.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.11438487493433058,
+   "cpu": 0.11511899999999997,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "ab81eddf2b926109321da0135eeecd99fefde8c2e92fdc7b0a3ea1430cdaebde",
+    "81059b4918b63903873601fd7eca67681b9493c20d17ed67a2bdbd90b08ff91e"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.280706207966432,
+   "cpu": 0.29184800000000166,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.5416744999820367,
+   "cpu": 0.5611290000000011,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.2806222910294309,
+   "cpu": 0.29207099999999997,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.27751799998804927,
+   "cpu": 0.28872499999999945,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.501173417083919,
+   "cpu": 0.523142,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.5407705410616472,
+   "cpu": 0.564551999999999,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.2754402499413118,
+   "cpu": 0.28716200000000214,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.2803085420746356,
+   "cpu": 0.29026700000000005,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.27912454202305526,
+   "cpu": 0.29046900000000164,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.28323529195040464,
+   "cpu": 0.2946270000000055,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2810405829222873,
+   "cpu": 0.29306599999999605,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.27979141706600785,
+   "cpu": 0.2913999999999959,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.5437748749973252,
+   "cpu": 0.562927000000002,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.2790922080166638,
+   "cpu": 0.29115199999999675,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.5576039170846343,
+   "cpu": 0.5754039999999989,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.27854237507563084,
+   "cpu": 0.28983300000000156,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.5407145420322195,
+   "cpu": 0.5651270000000039,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.5440237920265645,
+   "cpu": 0.5670410000000032,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.5434964160667732,
+   "cpu": 0.5668190000000024,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.2769384169951081,
+   "cpu": 0.28825199999999995,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.28266808297485113,
+   "cpu": 0.2937999999999974,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.27744166599586606,
+   "cpu": 0.2888200000000012,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.5406209590146318,
+   "cpu": 0.5642289999999974,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.5432529581012204,
+   "cpu": 0.5627689999999959,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.4968554169172421,
+   "cpu": 0.5174930000000018,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.27749208407476544,
+   "cpu": 0.28886599999999873,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.27818137500435114,
+   "cpu": 0.29022399999999493,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.2789839160395786,
+   "cpu": 0.2902339999999981,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.2823486659908667,
+   "cpu": 0.2927760000000035,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6737.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.5474766249535605,
+   "cpu": 0.5501870000000011,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "73e9543d38db45d8ba1a9b83aae5d496b1e7d965de8a9204e0eca15ca6d1998e",
+    "46562919d208d3d5e0d74cc515e8a64f3a3db62bd0f015492de842c7a4eb2612"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.3187323750462383,
+   "cpu": 0.3302449999999979,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.6254869169788435,
+   "cpu": 0.6483970000000028,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.6307878328952938,
+   "cpu": 0.6542150000000007,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.6298834170447662,
+   "cpu": 0.6531549999999982,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.5778165420051664,
+   "cpu": 0.5980249999999998,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.3180312500335276,
+   "cpu": 0.3292810000000017,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.6187320000026375,
+   "cpu": 0.6418040000000005,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.5775887079071254,
+   "cpu": 0.599460999999998,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.624352291924879,
+   "cpu": 0.642240000000001,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.3222417919896543,
+   "cpu": 0.3329870000000028,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.32143529201857746,
+   "cpu": 0.3330759999999984,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.6199860000051558,
+   "cpu": 0.6437639999999973,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.3179361670045182,
+   "cpu": 0.3294250000000005,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.3209638330154121,
+   "cpu": 0.33285399999999754,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.6247632500017062,
+   "cpu": 0.6474619999999973,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.3199123339727521,
+   "cpu": 0.33161500000000643,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.578479207935743,
+   "cpu": 0.5984580000000008,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.32191912503913045,
+   "cpu": 0.333001000000003,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.3215884999372065,
+   "cpu": 0.33316399999999646,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.32145537494216114,
+   "cpu": 0.333008999999997,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.32149141596164554,
+   "cpu": 0.33310699999999827,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.6280546669149771,
+   "cpu": 0.6472219999999993,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.32021845900453627,
+   "cpu": 0.3315430000000035,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.31964325008448213,
+   "cpu": 0.33159700000000214,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.31806662504095584,
+   "cpu": 0.3294919999999948,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.3189823330612853,
+   "cpu": 0.33029200000000003,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.6284477920271456,
+   "cpu": 0.6452869999999962,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.31932920799590647,
+   "cpu": 0.33163600000000315,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.3195682909572497,
+   "cpu": 0.3309119999999979,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_6839.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.32018170808441937,
+   "cpu": 0.3317079999999919,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "871abdf6183ddffc61f687b54feb581d680971f1eaf00385658228d39e14a7b4",
+    "7ac694a95017c5712edfe13d0fad4d95c1ab723cff77b7a0793db80229036082"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.24097420799080282,
+   "cpu": 0.2422159999999991,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.2441583750769496,
+   "cpu": 0.24514899999999784,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.471216999925673,
+   "cpu": 0.47370200000000295,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.4352604999439791,
+   "cpu": 0.4393299999999982,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.2441886670421809,
+   "cpu": 0.245088999999993,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.24671837501227856,
+   "cpu": 0.24754599999999982,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.24473212496377528,
+   "cpu": 0.24591200000000413,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.4816437920089811,
+   "cpu": 0.48161799999999744,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.24477558303624392,
+   "cpu": 0.24615199999999504,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.4339333330281079,
+   "cpu": 0.43646500000001254,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.24897379102185369,
+   "cpu": 0.25050999999999135,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.4754744580714032,
+   "cpu": 0.4769139999999936,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.24167541600763798,
+   "cpu": 0.24299699999998836,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.24598679097834975,
+   "cpu": 0.24725200000000314,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.24349195789545774,
+   "cpu": 0.24509199999999964,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.24362916592508554,
+   "cpu": 0.2450009999999878,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.47157445806078613,
+   "cpu": 0.47627399999998943,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.4709391249343753,
+   "cpu": 0.473109000000008,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.24214533402118832,
+   "cpu": 0.24341900000000294,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.4346359589835629,
+   "cpu": 0.4370890000000003,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.46650983300060034,
+   "cpu": 0.4693160000000063,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.471871167072095,
+   "cpu": 0.47359600000000057,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.24539649998769164,
+   "cpu": 0.24657100000000298,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.24305070901755244,
+   "cpu": 0.2442970000000031,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.244040249963291,
+   "cpu": 0.24510800000000188,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.24422074994072318,
+   "cpu": 0.24588200000000882,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.24386512499768287,
+   "cpu": 0.24516700000000924,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.24055179196875542,
+   "cpu": 0.241769000000005,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.47086558397859335,
+   "cpu": 0.47406599999999344,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_4579.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.4850512499688193,
+   "cpu": 0.4818879999999979,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f94aa30a323c8b995ef68b3821a39a01665e9799de5b4fa9d6fac029ee7d6cf8",
+    "918caf80e9a2e1407cb29b55daa8e421757426cbb163121dcad0b1599c245828"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.4602049159584567,
+   "cpu": 0.4622279999999961,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.25663566600997,
+   "cpu": 0.25767600000000357,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.2561429999768734,
+   "cpu": 0.2568819999999903,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.2579878329997882,
+   "cpu": 0.25846200000000863,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.25736974994651973,
+   "cpu": 0.25836499999999774,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2561672090087086,
+   "cpu": 0.2572530000000057,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.2552334170322865,
+   "cpu": 0.2561900000000037,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.25595391693059355,
+   "cpu": 0.2568990000000042,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.4984818749362603,
+   "cpu": 0.5008710000000036,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.25619491597171873,
+   "cpu": 0.257401999999999,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.4922477499349043,
+   "cpu": 0.49472000000000094,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2556279579875991,
+   "cpu": 0.2568679999999972,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.2534313329961151,
+   "cpu": 0.2545110000000079,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.2550051249563694,
+   "cpu": 0.2559750000000065,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.2589283750858158,
+   "cpu": 0.25964799999999855,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.49924195802304894,
+   "cpu": 0.5019220000000075,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.259408041019924,
+   "cpu": 0.2599400000000003,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.49454725009854883,
+   "cpu": 0.4992600000000067,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.25518416694831103,
+   "cpu": 0.25611700000000326,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.2573003750294447,
+   "cpu": 0.25818900000000156,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.5005834159674123,
+   "cpu": 0.5026790000000005,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.25626533397007734,
+   "cpu": 0.2572270000000003,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.5005105000454932,
+   "cpu": 0.5024249999999881,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.45996937493328005,
+   "cpu": 0.46348199999999906,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.49624699994456023,
+   "cpu": 0.4975069999999988,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.5115145829040557,
+   "cpu": 0.5074209999999937,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.2582187079824507,
+   "cpu": 0.2590809999999948,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.26412404188886285,
+   "cpu": 0.2607500000000016,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.49845837499015033,
+   "cpu": 0.5005100000000056,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_7385.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.46072637499310076,
+   "cpu": 0.46277199999998686,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "28f29b2552e00bcc8cfe666656201fdaa9c593a5e1424420dcd928b69e352429",
+    "62455d60ab80d699bed8a17d1b3497790f630107197eb5403d959c7fbb034ca9"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.30311887501738966,
+   "cpu": 0.30363200000000745,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.30122775002382696,
+   "cpu": 0.3016199999999998,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.5891999589512125,
+   "cpu": 0.5912160000000029,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.30245158402249217,
+   "cpu": 0.3031220000000019,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.30114229198079556,
+   "cpu": 0.30199000000000353,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.30264808400534093,
+   "cpu": 0.30325000000000557,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.5885150840040296,
+   "cpu": 0.5916699999999935,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.30008166702464223,
+   "cpu": 0.30093300000000056,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2995181670412421,
+   "cpu": 0.30052200000000084,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.3024817080004141,
+   "cpu": 0.30327700000000846,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.5887085410067812,
+   "cpu": 0.5904330000000044,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.5894529999932274,
+   "cpu": 0.5904979999999966,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.30274062510579824,
+   "cpu": 0.3033049999999946,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.3026580000296235,
+   "cpu": 0.3031529999999947,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.5511217920575291,
+   "cpu": 0.5528529999999989,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.5884653750108555,
+   "cpu": 0.5907610000000005,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.30064295907504857,
+   "cpu": 0.3014829999999904,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.5620412909192964,
+   "cpu": 0.5599429999999899,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.5836097500286996,
+   "cpu": 0.5853350000000006,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.5487216670298949,
+   "cpu": 0.5498949999999923,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.33867450000252575,
+   "cpu": 0.3299340000000086,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.3032009160378948,
+   "cpu": 0.30369699999999966,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.29906254110392183,
+   "cpu": 0.29954999999999643,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.5883763750316575,
+   "cpu": 0.5896600000000092,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.5906643330818042,
+   "cpu": 0.5914779999999951,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.29939704190474004,
+   "cpu": 0.30022400000000005,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.5855329999467358,
+   "cpu": 0.5872569999999939,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.29913308401592076,
+   "cpu": 0.2999240000000043,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.30256087495945394,
+   "cpu": 0.3040979999999962,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_2799.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.30058000003919005,
+   "cpu": 0.3013090000000034,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "7ce681007aefdeba448cf510464441fd05887f4ceec08520e81f0716a2a64b2b",
+    "becb12d9dd3d7aa9e1f2f0dbfe7d85befdd0e846d54f9eb5ae701ea2d3fa4448"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.25223020801786333,
+   "cpu": 0.2638369999999952,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2524406670127064,
+   "cpu": 0.26395500000000993,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.25317512499168515,
+   "cpu": 0.26461899999999616,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.49124495906289667,
+   "cpu": 0.510918999999987,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.2496237080777064,
+   "cpu": 0.2613060000000047,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.2535557500086725,
+   "cpu": 0.26490499999999884,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.48695675004273653,
+   "cpu": 0.5115880000000033,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.25191283295862377,
+   "cpu": 0.26347199999999305,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.48555070895235986,
+   "cpu": 0.5103319999999911,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2530607080552727,
+   "cpu": 0.2648670000000095,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.4917960830498487,
+   "cpu": 0.511248000000009,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.48813591594807804,
+   "cpu": 0.5081780000000009,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.25052124995272607,
+   "cpu": 0.26224200000000053,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.26202370796818286,
+   "cpu": 0.27110700000000065,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.2548909999895841,
+   "cpu": 0.2663790000000006,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.4938066670438275,
+   "cpu": 0.5168550000000067,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.48964904190506786,
+   "cpu": 0.5137509999999992,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.2526115409564227,
+   "cpu": 0.2639829999999961,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.48610075004398823,
+   "cpu": 0.5097559999999959,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.45122691604774445,
+   "cpu": 0.4728410000000025,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.25252420792821795,
+   "cpu": 0.26415900000000647,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.2528323329752311,
+   "cpu": 0.2650909999999982,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2521558339940384,
+   "cpu": 0.26455500000000143,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.2505935418885201,
+   "cpu": 0.2625730000000033,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.25140862504485995,
+   "cpu": 0.26318299999999795,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.25047624995931983,
+   "cpu": 0.26223699999999894,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.2536320829531178,
+   "cpu": 0.2656389999999931,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.4534229169366881,
+   "cpu": 0.476263000000003,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.48873666708823293,
+   "cpu": 0.5121129999999994,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_4324.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.4472797500202432,
+   "cpu": 0.4697360000000117,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "f996df923ec4e1d437f503981e3ceddda0a0b7d2a4ab7808e248604ad3b27f9b",
+    "1853c02b0a194c111064cea212f6eb45225c73bd077572f84c8f802fbd458c57"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.11545504094101489,
+   "cpu": 0.12178299999999354,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.11618395801633596,
+   "cpu": 0.12201899999999455,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.11535791598726064,
+   "cpu": 0.12174400000000674,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.11673329200129956,
+   "cpu": 0.12261800000000278,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.11323970893863589,
+   "cpu": 0.11957800000000418,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.11648650001734495,
+   "cpu": 0.12372000000000583,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.21999762498307973,
+   "cpu": 0.23080199999999707,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.22556124988477677,
+   "cpu": 0.2378970000000038,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.22688995802309364,
+   "cpu": 0.23908200000001045,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.11346412496641278,
+   "cpu": 0.11925700000000461,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.2266927920281887,
+   "cpu": 0.23897700000000555,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.2236824999563396,
+   "cpu": 0.2336310000000026,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.11463879095390439,
+   "cpu": 0.12077899999999886,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.1162671250058338,
+   "cpu": 0.12267899999999088,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.11550504202023149,
+   "cpu": 0.12158499999999606,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.11591945798136294,
+   "cpu": 0.1220739999999978,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.22367024992126971,
+   "cpu": 0.2346679999999992,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.11490870791021734,
+   "cpu": 0.12078900000000203,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.22134708298835903,
+   "cpu": 0.23385500000000548,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.2251217500306666,
+   "cpu": 0.23755400000000293,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.11509791703429073,
+   "cpu": 0.12120799999999576,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.11453962500672787,
+   "cpu": 0.12103700000000117,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.11380295804701746,
+   "cpu": 0.11978799999999978,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.11491062492132187,
+   "cpu": 0.12095399999999756,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 6451200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.2179626659490168,
+   "cpu": 0.23089399999999216,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.11544337496161461,
+   "cpu": 0.12021899999999164,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2079529999755323,
+   "cpu": 0.21846200000000238,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.20603070897050202,
+   "cpu": 0.21676800000000185,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.12413308396935463,
+   "cpu": 0.12229700000000321,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_8401.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.20479004201479256,
+   "cpu": 0.2156219999999962,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 1843200,
+   "sha": [
+    "782d0035cb480e51993ca5359f662091dac8653fcdd5c3b50594e58f6ef340ca",
+    "3242486b139045abda70eb21d6f6a7ea8135673be322ed71cd501562a057cd5e"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.5051260000327602,
+   "cpu": 0.5280609999999939,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.2810509579721838,
+   "cpu": 0.29317999999999245,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.29228762490674853,
+   "cpu": 0.29575700000000893,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.28559995896648616,
+   "cpu": 0.29532199999999875,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2827218340244144,
+   "cpu": 0.29497700000000293,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.2802650830708444,
+   "cpu": 0.29255299999999806,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.2832353339763358,
+   "cpu": 0.2956190000000021,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.5469589580316097,
+   "cpu": 0.5711559999999878,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.5447153749410063,
+   "cpu": 0.5652240000000006,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.5478826669277623,
+   "cpu": 0.5717539999999985,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.28662212495692074,
+   "cpu": 0.29798900000000117,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.28385529189836234,
+   "cpu": 0.29532199999999875,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.28188191598746926,
+   "cpu": 0.2939230000000066,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.2827480840496719,
+   "cpu": 0.29467800000000466,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.5479941670782864,
+   "cpu": 0.5686460000000011,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.28164570801891387,
+   "cpu": 0.29375400000000695,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.28032858297228813,
+   "cpu": 0.29194100000000844,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.27980854210909456,
+   "cpu": 0.29166400000001147,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.551723999902606,
+   "cpu": 0.575876000000008,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.5513940829550847,
+   "cpu": 0.5750560000000036,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.5452421249356121,
+   "cpu": 0.569383000000002,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.2801426249789074,
+   "cpu": 0.29231700000001126,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.28156050003599375,
+   "cpu": 0.29404300000000205,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.2803060000296682,
+   "cpu": 0.2926429999999982,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.5210695000132546,
+   "cpu": 0.5331399999999888,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.5056691250065342,
+   "cpu": 0.5287479999999931,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.27914187498390675,
+   "cpu": 0.29132300000000555,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.5448578329524025,
+   "cpu": 0.5649920000000037,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.5472117919707671,
+   "cpu": 0.5711370000000073,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_9717.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.27932712505571544,
+   "cpu": 0.29119099999999776,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dafa2f0fa1214c645969e6d8048ca5a2c8642e801cb7ccc616a9d4b330621924",
+    "c0a5b5ae84045ecbea15f73fe798443a2828d486fb339d099ce107fe29a432d5"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.3094962500035763,
+   "cpu": 0.32132900000001996,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.30968208296690136,
+   "cpu": 0.3214319999999873,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.5979382079094648,
+   "cpu": 0.6222950000000083,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.6002512499690056,
+   "cpu": 0.6243639999999857,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.5997138330712914,
+   "cpu": 0.6200469999999996,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.5552095000166446,
+   "cpu": 0.5772169999999903,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.31013833300676197,
+   "cpu": 0.32169099999998707,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.306434000027366,
+   "cpu": 0.3186800000000005,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.3064873340772465,
+   "cpu": 0.31887100000000146,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.5518555829767138,
+   "cpu": 0.5744149999999877,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.6029677499318495,
+   "cpu": 0.6261000000000081,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.30802150000818074,
+   "cpu": 0.32012399999999275,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.5555631670868024,
+   "cpu": 0.5779899999999998,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.5983513339888304,
+   "cpu": 0.6220930000000067,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.3087307920213789,
+   "cpu": 0.3203800000000001,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.6153451669961214,
+   "cpu": 0.6297069999999962,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.30900066706817597,
+   "cpu": 0.3207569999999862,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.30521533405408263,
+   "cpu": 0.31722399999998174,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.5999699159292504,
+   "cpu": 0.6203339999999855,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.5991577500244603,
+   "cpu": 0.6192719999999952,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.3053197499830276,
+   "cpu": 0.31750900000000115,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.6023977500153705,
+   "cpu": 0.6266799999999932,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.3039844580926001,
+   "cpu": 0.3157199999999989,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.30575287505052984,
+   "cpu": 0.31723299999998744,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.30387762503232807,
+   "cpu": 0.31623400000000856,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.3065067500574514,
+   "cpu": 0.3186139999999966,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.30527237500064075,
+   "cpu": 0.3172469999999805,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.306446332950145,
+   "cpu": 0.3185059999999851,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.3069476670352742,
+   "cpu": 0.31905100000000175,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_6837.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.30758708296343684,
+   "cpu": 0.3195839999999919,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "6d36ac4f57c541191c47fd161ad10fddebca50fdb8273348aaf33448d7156817",
+    "38ddcb015e44961a5546f96c8824dc09b200f97b62dc51315e57182235bd4924"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.2578356669982895,
+   "cpu": 0.2706179999999847,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.25752525008283556,
+   "cpu": 0.2698429999999803,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.4616435000207275,
+   "cpu": 0.4829679999999996,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2568766250042245,
+   "cpu": 0.2689890000000048,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.258231749990955,
+   "cpu": 0.26814600000000155,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.2585799170192331,
+   "cpu": 0.27076999999999884,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.4634694999549538,
+   "cpu": 0.48539800000000355,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.500608874950558,
+   "cpu": 0.5247420000000034,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.25803616701159626,
+   "cpu": 0.2698249999999973,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.25775925000198185,
+   "cpu": 0.27003399999998123,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.2568352499511093,
+   "cpu": 0.2689149999999927,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.2583415840053931,
+   "cpu": 0.27033300000002214,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.4964858749881387,
+   "cpu": 0.5173020000000008,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.256941374973394,
+   "cpu": 0.2691020000000037,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.25898058398161083,
+   "cpu": 0.2710230000000138,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.5117277909303084,
+   "cpu": 0.5255620000000079,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.25764408300165087,
+   "cpu": 0.26940199999998526,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.2569047909928486,
+   "cpu": 0.26870600000000877,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.2577162920497358,
+   "cpu": 0.27000400000000013,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.49995554191991687,
+   "cpu": 0.5244380000000035,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.49826129199936986,
+   "cpu": 0.5218260000000043,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.257697332999669,
+   "cpu": 0.270085000000023,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.46280312503222376,
+   "cpu": 0.4851020000000119,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.49982295802328736,
+   "cpu": 0.5202859999999987,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.2557032919721678,
+   "cpu": 0.2678889999999967,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.2604817919200286,
+   "cpu": 0.27192700000000514,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.5020032919710502,
+   "cpu": 0.521111999999988,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.4994400420691818,
+   "cpu": 0.5236919999999827,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.25549920892808586,
+   "cpu": 0.26724799999999505,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_9171.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.4973824169719592,
+   "cpu": 0.5214890000000025,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "0878adefd2f28f042bc307fe901363d2511f22babab3b090beab7eef27df391c",
+    "03597f03dd6a3892ad45344185577ef41dc18d6dc43edb001068f2c61330b231"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.37254037510138005,
+   "cpu": 0.3957680000000039,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.33747420797590166,
+   "cpu": 0.3585440000000233,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 0,
+   "elapsed": 0.37046262505464256,
+   "cpu": 0.3949790000000064,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.19493629201315343,
+   "cpu": 0.20646500000000856,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.19430870795622468,
+   "cpu": 0.2060160000000053,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.3693911660229787,
+   "cpu": 0.3934560000000147,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 1,
+   "elapsed": 0.4077205409994349,
+   "cpu": 0.4060389999999927,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.19409283297136426,
+   "cpu": 0.20607200000000603,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.36493704200256616,
+   "cpu": 0.38420499999998015,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.19272391591221094,
+   "cpu": 0.20519600000000082,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.1914463749853894,
+   "cpu": 0.20368799999999965,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.1967961669433862,
+   "cpu": 0.20830499999999574,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.19413679197896272,
+   "cpu": 0.20665799999997603,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.192275834036991,
+   "cpu": 0.20403199999998378,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.19212320796214044,
+   "cpu": 0.20425399999999172,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.19196824997197837,
+   "cpu": 0.20446799999999143,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.19010866701137275,
+   "cpu": 0.2021440000000041,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.19325562508311123,
+   "cpu": 0.20573400000000674,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.36447358410805464,
+   "cpu": 0.38536999999999466,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 2,
+   "elapsed": 0.33468500000890344,
+   "cpu": 0.35706000000001836,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.1925291249062866,
+   "cpu": 0.204560999999984,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 14515200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.3339930830989033,
+   "cpu": 0.35621900000001006,
+   "hits": 2,
+   "decoded": 82,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.19160970801021904,
+   "cpu": 0.20369199999998955,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "earliest",
+   "rep": 0,
+   "elapsed": 0.18995554198045284,
+   "cpu": 0.20224200000001247,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.3690967500442639,
+   "cpu": 0.3929510000000107,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "recent",
+   "rep": 1,
+   "elapsed": 0.19320683390833437,
+   "cpu": 0.20553300000000263,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 0,
+   "policy": "independent",
+   "rep": 2,
+   "elapsed": 0.37278887489810586,
+   "cpu": 0.3969369999999799,
+   "hits": 0,
+   "decoded": 90,
+   "pool_bytes": 0,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 8,
+   "policy": "recent",
+   "rep": 0,
+   "elapsed": 0.19395075005013496,
+   "cpu": 0.20581799999999362,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 1,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 2,
+   "elapsed": 0.19157654198352247,
+   "cpu": 0.20388500000001386,
+   "hits": 12,
+   "decoded": 45,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  },
+  {
+   "clip": "video_7451.mp4",
+   "lag": 6,
+   "cap": 2,
+   "policy": "earliest",
+   "rep": 1,
+   "elapsed": 0.3660319170448929,
+   "cpu": 0.3864799999999775,
+   "hits": 4,
+   "decoded": 90,
+   "pool_bytes": 4147200,
+   "sha": [
+    "dd68d48110a3e1818074b51fd332f6f13fd4c9a645fb4ede107b3ad2437871d3",
+    "262a1422e5f013dbd4402a0de27074f10dcb3a0e75a8d08c1918b0c041f405b7"
+   ]
+  }
+ ]
+}
