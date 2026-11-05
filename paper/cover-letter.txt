@@ -7,4 +7,6 @@ Our main result is a reversal in policy ranking. Protecting more requested frame
 We believe these findings are relevant to readers designing multimedia processing pipelines and resource managers.
 
 Sincerely,
-The corresponding author
+Kaiwen Gong
+Corresponding author
+kaiwengong1122@gmail.com

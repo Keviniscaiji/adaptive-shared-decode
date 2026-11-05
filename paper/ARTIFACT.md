@@ -1,6 +1,6 @@
 # Reproducing the manuscript
 
-The PDF is generated from the ACM single-column manuscript source. Four vector figures come from trial records. The article uses anonymized author metadata pending author confirmation.
+The PDF is generated from the ACM single-column manuscript source. Four vector figures come from trial records. The anonymous review copy is manuscript.pdf. The named copy is signed.pdf, built from signed.tex. signed-source.zip includes author metadata.
 
 ## Data and environment
 
