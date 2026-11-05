@@ -34,3 +34,9 @@ python3 scripts/benchmark_decode.py --repeats 3 --output /tmp/shared-decode-base
 **Adaptive Decode Sharing for Asynchronous Multi-Task Video Pipelines**
 
 希望验证的贡献：在相同输入、模型、质量、TPU 数量和端到端 SLO 下，自适应共享能够比独立解码和有界静态共享完成更多有效任务，同时控制内存与长尾。尚无任何加速倍数或 TPU 利用率提升结论。
+
+## 第二轮：并发与期限
+
+[查重对照](docs/related-work.md) · [参考文献 BibTeX](references.bib) · [窗口实验](docs/window-results.md) · [目标期刊与投稿门槛](docs/journal.md)
+
+运行：`python3 scripts/window_experiment.py /tmp/window-trials.json`。需要 POSIX 系统、Python 和含 libx264 的 FFmpeg。不同机器上的校准与时延会不同。原始记录：[105 次运行](benchmarks/window-trials.json)。

@@ -26,3 +26,18 @@
 ## 可站得住的候选区别
 
 保持模型与采样语义不变，按消费偏移和短期输入饥饿动态拆合解码组，并显式核算 GOP 重解码、帧驻留、拷贝和隔离成本。若已有工作已覆盖相同问题，则应收缩到 TPU 供给控制、形成测量论文，或停止创新性主张。
+
+## 追加查重：哪些主张应当删除？
+
+本轮检索围绕 multi-query video analytics、shared decode、GOP cache、deadline scheduling，并检查论文、项目源码和厂商示例。文献条目见 [BibTeX](../references.bib)。
+
+|最接近的来源|已覆盖|本研究必须补出的差异/对照|
+|---|---|---|
+|[VideoEdge，论文 §IV-C](https://www.microsoft.com/en-us/research/wp-content/uploads/2018/07/cascade.pdf)|同一摄像头多个查询的公共前缀可以合并；合并决策考虑精度和资源。|删除“首次动态决定共享”的表述。固定模型与准确度，观察异步到达和下游输入等待引起的代价。|
+|[Switchboard](https://doi.org/10.1016/j.future.2026.108768)|回溯查询利用常驻 decoder、相邻请求微批合并及结果缓存。|最重要的算法基线。必须把持久 worker、seek、微批都打开；冷启动一进程一遍扫描的结果不够。|
+|[NVIDIA VSS](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/blob/develop/docs/real-time-vlm.mdx)|相同 RTSP 流和兼容参数下，请求共享实时 decode pipeline。|工业上已有跨请求共享，首版应提供兼容任务立即加入已有流的基线。|
+|[NVIDIA ACCV-Lab](https://github.com/NVIDIA/ACCV-Lab/blob/main/packages/on_demand_video_decoder/docs/sample.md)|跨进程共享压缩 GOP 包、异步预取、批量读取。|编码字节复用和已解码像素复用是两层；分别测 demux、decode、驻留、复制。|
+|[Decord](https://github.com/dmlc/decord)|同批重复帧索引去重。|采样集合求并集不能作为创新。|
+|[NVP，CVPR 2026](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Neural-Centric_Video_Processing_Pipeline_for_Unified_Multi-Task_Inference_CVPR_2026_paper.html)|多个视觉任务共享学习到的视频表示。|它改变表示，本研究保持媒体与模型输入语义；不能将两者的吞吐直接比较。|
+
+**判定：原始宽题重复度高。** 尚值得检验的问题是：当恢复慢消费者需要重解码，而保留帧会挤压其他任务的内存时，下游 ready-batch 水位能否帮助选择释放/重算，使更多任务按时完成？本轮只实现了截止时间控制的合并窗口，尚未实现帧池、慢消费者拆分或 TPU 反馈。不能据此声明新机制已优于上述系统。
