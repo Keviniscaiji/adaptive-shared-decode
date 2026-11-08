@@ -1,6 +1,6 @@
 \begin{figure}
 \centering\includegraphics[width=.94\linewidth]{figures/retention.pdf}
-\caption{CPU time relative to independent readers on the same clip. Points are medians over 16 clip-level ratios. Bars are paired-clip percentile bootstrap intervals (95\%). Budgets are measured in grayscale frames.}
+\caption{CPU time relative to independent readers on the same clip. Points are medians over 16 clip-level ratios. Bars are paired-clip percentile bootstrap intervals (95\%). Some intervals are narrower than the marker size. Budgets are measured in grayscale frames.}
 \Description{At short lag the retained policies use roughly half the independent CPU time. With six steps of lag the two-frame policies approach the independent cost.}
 \end{figure}
 The two-frame pool serves all twelve follower reads at a lag of one. The recent policy uses a median 0.515 of independent CPU time (95\% clip-bootstrap interval 0.513--0.518). At a lag of six the eight-frame pool also suffices; recent uses 0.516 (0.511--0.517). For this event order, a full-hit schedule needs room for the producer's current frame and the outstanding frames that precede it. This explains why increasing capacity at a short lag has little effect.

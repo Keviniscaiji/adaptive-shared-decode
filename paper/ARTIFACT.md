@@ -37,3 +37,26 @@ the vector figure and its numeric summary. Digest checks and output-count
 checks run on every trial. Next use is an isolated admission/eviction rule,
 not a build of Vidformer. CPU includes rule selection, PyAV reads and digest
 generation; re-encoding, constructing the index, and reference work are excluded.
+
+## Linux RGB24 replication and static policy sweep
+
+Run `python3 scripts/static_sweep.py` in the PyAV environment. This writes
+deterministic work counts for the regular grid, six previously used seeds,
+and 128 additional irregular seeds. The nominal lag and step on irregular
+traces are fixed at five ticks and four frames across seeds.
+
+For the Linux replication, from the repository root prepare the three
+checksummed native 1080p inputs using the same public manifest as above.
+The raw video stays outside the artifact. For example, use the following
+commands with absolute paths to the prepared inputs and output directory.
+
+    python3 scripts/prepare_hd.py data /tmp/asd-hd-input
+    mkdir -p /tmp/asd-hd-output
+    docker build -t asd-hd-revision:1 experiments/hd
+    docker run --rm --network none --cpuset-cpus 0,1 --memory 2g --read-only --tmpfs /tmp -e PYTHONDONTWRITEBYTECODE=1 -v "$PWD/scripts:/work/scripts:ro" -v "$PWD/shared_decode:/work/shared_decode:ro" -v /tmp/asd-hd-input:/inputs:ro -v /tmp/asd-hd-output:/output -w /work asd-hd-revision:1 python scripts/hd_experiment.py /inputs /output/hd.json
+    cp /tmp/asd-hd-output/hd.json benchmarks/hd.json
+    python3 scripts/hd_summary.py
+
+PDFs in the manuscript source ZIP files include all figures used by the
+corresponding TeX files. The supplement includes the Linux image build
+recipe, trial records, tested static policy and summary script.

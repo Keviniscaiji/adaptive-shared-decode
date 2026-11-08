@@ -48,3 +48,5 @@ python3 scripts/benchmark_decode.py --repeats 3 --output /tmp/shared-decode-base
 论文聚焦 host 侧的解码与交付权衡。新增 480 次原始视频保留实验与 360 次 indexed-seek 实验，采用具有独立游标的两种确定性视觉操作。原始逐次结果在 benchmarks/。用给定采样与滞后选择策略是受控机制验证，不能据此声称生产 TPU 的吞吐收益。
 
 The [next-use comparison](paper/next-use-results.tex) evaluates equal-budget policies on six irregular declared schedules and eight public clips. See the [artifact instructions](paper/ARTIFACT.md) for the raw trials, digest checks and paired CPU analysis.
+
+The [1080p replication and static-policy sweep](paper/hd-results.tex) report measured CPU, RGB pool size and failures of a one-comparison GOP/lag rule. Reproduction commands are in the [artifact guide](paper/ARTIFACT.md).
