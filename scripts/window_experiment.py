@@ -43,8 +43,9 @@ def trial(path, releases, slos, mode, estimate, reference):
     def cutoff():
         interval = int(mode[5:]) / 1000 if mode.startswith('fixed') else WINDOW
         limit = releases[pending[0]] + interval
-        if mode == 'adaptive':
-            limit = min(limit, *(releases[i]+slos[i]-estimate for i in pending))
+        if mode in ('adaptive', 'guarded'):
+            service = estimate[len(pending)] if mode == 'guarded' else estimate
+            limit = min(limit, *(releases[i]+slos[i]-service for i in pending))
         return limit
     with ThreadPoolExecutor(max_workers=3) as pool:
         # Arrival trace drives the harness. Decisions see only admitted requests.

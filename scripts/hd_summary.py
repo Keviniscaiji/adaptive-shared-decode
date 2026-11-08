@@ -1,10 +1,13 @@
 """Print paired clip medians, planning cost and RGB pool footprint."""
+import argparse
 from collections import defaultdict
 import json
 from pathlib import Path
 from statistics import median
 
-rows = json.loads(Path('benchmarks/hd.json').read_text())['rows']
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('records', nargs='?', type=Path, default=Path('benchmarks/hd.json'))
+rows = json.loads(parser.parse_args().records.read_text())['rows']
 groups = defaultdict(list)
 for row in rows:
     groups[row['gop'], row['lag'], row['policy'], row['clip']].append(row)

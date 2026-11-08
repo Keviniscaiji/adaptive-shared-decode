@@ -1,0 +1,14 @@
+# Response to Gemini review
+
+Google Gemini 4 Argon High reviewed the anonymous TeX sources, bibliography and the HD and dispatch scripts at commit e6cbea6 through the Antigravity CLI. It produced six findings. This is a model review, not a journal referee decision. We checked suggested numbers against archived rows before revising.
+
+| Finding | Evidence and disposition |
+| --- | --- |
+| Iterator work and CPU can rank policies differently. Table 2 omits recent retention. | Added all policy CPU ratios against independent readers and both candidate output counts. At GOP 48, lag six, the actual earliest/recent counts are 266/262 and hits are 11/2. The review's illustrative 270/262 and 4/2 were incorrect. Nine additional conversions can offset four avoided iterator outputs. The weighted expression is a diagnostic, with no fitted CPU predictor claimed. |
+| Digesting full frames inside timed trials can mask changes in CPU. | Added 180 Linux trials with RGB conversion retained and full-buffer hashing removed from the timed path. All counts and pool sizes match the verified run. The static/selector ratios are 1.004, 1.004, 1.001 and 1.015. The two passes took place at different times. |
+| Same-tick ordering changes the capacity boundary. | Tested production-first and consumption-first on identical irregular traces. With fixed lag, consuming first allows full hits at capacity equal to lag. Added contested-only results for both orders. |
+| The selector includes next use among its two candidates, and the original GOP-48 prefix covers one GOP. | Compared CPU to fixed recent retention (0.998, per-clip range 0.993–1.005). Added multiple-GOP trace modeling. Emitted frames and CPU from those two experiments have different evidentiary scope. No head-to-head claim about Vidformer's entire engine. |
+| Fixed nominal lag and stride make the original irregular test a GOP lookup. Ties inflate apparent accuracy. | Removed 727/768 from the abstract. Of 190 regular-grid contested cases 141 match. Tested 32 seeds, three lags, three strides, five GOP sizes and two capacities on 60-request sequences. Of 2,324 contested producer-first conditions, the proposed rule matches in 1,570. A capacity-adjusted alternative matches in 1,362. |
+| The urgent stress case spends the entire slack and scans through end of clip. | Added 42 dispatch trials with service reserves calibrated under overlap and a separate close-arrival condition. On the tight case immediate/median/guarded miss in 2/7, 6/7, 3/7 trials. Clarified full-ingestion timing versus early termination. The original seven misses were observed, not mathematically inevitable. |
+
+The empirical claims remain scoped to host-side software decoding on one physical machine. The new sweep models work counts. New CPU timings are from actual FFmpeg and PyAV executions.

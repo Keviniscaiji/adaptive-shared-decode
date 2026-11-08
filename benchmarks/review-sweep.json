@@ -1,0 +1,38 @@
+{
+  "False": {
+    "conditions": 2880,
+    "contested": 2324,
+    "rules": {
+      "static": {
+        "matches": 1570,
+        "excess_frames": 12562
+      },
+      "capacity": {
+        "matches": 1362,
+        "excess_frames": 23520
+      },
+      "gop_only": {
+        "matches": 1467,
+        "excess_frames": 22230
+      }
+    }
+  },
+  "True": {
+    "conditions": 2880,
+    "contested": 2324,
+    "rules": {
+      "static": {
+        "matches": 1674,
+        "excess_frames": 11180
+      },
+      "capacity": {
+        "matches": 1460,
+        "excess_frames": 20592
+      },
+      "gop_only": {
+        "matches": 1480,
+        "excess_frames": 23393
+      }
+    }
+  }
+}

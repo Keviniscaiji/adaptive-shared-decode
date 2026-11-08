@@ -60,3 +60,15 @@ commands with absolute paths to the prepared inputs and output directory.
 PDFs in the manuscript source ZIP files include all figures used by the
 corresponding TeX files. The supplement includes the Linux image build
 recipe, trial records, tested static policy and summary script.
+
+For the timestamp-only sensitivity run, repeat the Linux command with output
+`/output/hd-nohash.json` and append `--timestamp-only`. The corresponding
+archive is `benchmarks/hd-nohash.json`. Summarize it with
+`python3 scripts/hd_summary.py benchmarks/hd-nohash.json`.
+
+Reproduce the multi-GOP event-order sweep with `python3 scripts/review_sweep.py`
+and the contention-calibrated dispatch follow-up with
+`python3 scripts/dispatch_guard.py benchmarks/dispatch-guard.json`.
+The former writes deterministic summary counts to `benchmarks/review-sweep.json`.
+The latter records the calibration observations, group membership, deadlines and
+individual latencies. The dispatch deadlines are recalibrated on each host.

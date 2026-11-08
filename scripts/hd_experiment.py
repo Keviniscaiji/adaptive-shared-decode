@@ -54,7 +54,13 @@ class Reader:
         raise ValueError(target)
 
 
-def trial(path, keys, gop, lag, policy, reference):
+def verify(item, expected, hash_pixels):
+    assert item[0] == expected[0]
+    if hash_pixels:
+        assert hashlib.sha256(item[1]).hexdigest() == expected[1]
+
+
+def trial(path, keys, gop, lag, policy, reference, hash_pixels=True):
     start = time.process_time()
     if policy == 'selector':
         rule = min(('recent', 'earliest'), key=lambda p: replay_outputs(
@@ -72,7 +78,7 @@ def trial(path, keys, gop, lag, policy, reference):
         for tick in range(SAMPLES + lag):
             if tick < SAMPLES:
                 item = producer.read(tick * STRIDE)
-                assert (item[0], hashlib.sha256(item[1]).hexdigest()) == reference[tick]
+                verify(item, reference[tick], hash_pixels)
                 if rule != 'independent':
                     if len(pool) == CAP and rule == 'recent':
                         del pool[min(pool)]
@@ -88,7 +94,7 @@ def trial(path, keys, gop, lag, policy, reference):
                     if follower is None:
                         follower = Reader(path, stack, keys)
                     item = follower.read(index * STRIDE)
-                assert (item[0], hashlib.sha256(item[1]).hexdigest()) == reference[index]
+                verify(item, reference[index], hash_pixels)
         readers = [producer] + ([follower] if follower else [])
         outputs = sum(r.outputs for r in readers)
         convert = sum(r.convert_cpu for r in readers)
@@ -101,6 +107,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('inputs', type=Path)
     parser.add_argument('output', type=Path)
+    parser.add_argument('--timestamp-only', action='store_true', help='Exclude per-delivery RGB hashing from timed trials')
     args = parser.parse_args()
     variants = json.loads((args.inputs/'variants.json').read_text())
     rows = []
@@ -121,13 +128,13 @@ def main():
                  ('independent','earliest','recent','static','selector') for rep in range(3)]
         rng.shuffle(cases)
         for lag, policy, rep in cases:
-            result = trial(path, keys, variant['gop'], lag, policy, reference)
+            result = trial(path, keys, variant['gop'], lag, policy, reference, not args.timestamp_only)
             rows.append(dict(clip=variant['source'], gop=variant['gop'], lag=lag,
                              policy=policy, rep=rep, **result))
         print(path.name, flush=True)
     args.output.write_text(json.dumps(dict(platform=platform.platform(),av=av.__version__,
         numpy=np.__version__,libraries=av.library_versions,
-        affinity=sorted(os.sched_getaffinity(0)), variants=variants, rows=rows),indent=1)+'\n')
+        affinity=sorted(os.sched_getaffinity(0)), hash_pixels=not args.timestamp_only, variants=variants, rows=rows),indent=1)+'\n')
 
 if __name__ == '__main__':
     main()
