@@ -6,7 +6,7 @@ The PDF is generated from the ACM single-column manuscript source. Five vector f
 
 Use Python 3.10+ on a POSIX host, FFmpeg with libx264, and PyAV, NumPy, and Matplotlib. The retention runs used Python 3.14.8, av 19.0.2 and NumPy 2.5.4. Figures used Matplotlib 3.11.2. FFmpeg version and machine metadata for the grouping experiment are recorded in its JSON. Use Tectonic or a LaTeX installation with acmart and BibTeX.
 
-Acquire the validation MP4 files listed by name and SHA-256 under `inputs` in `benchmarks/retention.json` from the [official Perception Test release](https://github.com/google-deepmind/perception_test). The source recordings are attributed to the Perception Test creators and distributed separately by them. No video redistribution is required. The sample came from a previously available validation subset. It is a convenience cohort with a deterministic selection rule.
+Acquire the validation MP4 files listed by name and SHA-256 under `inputs` in `benchmarks/retention.json` from the [official Perception Test release](https://github.com/google-deepmind/perception_test). The source recordings are attributed to the Perception Test creators and distributed separately by them. No video redistribution is required. The 16 selected filenames can be reconstructed from the 119 clips in the local validation subset used for the experiment. The published manifest fixes the cohort independently of access to that subset. It is a convenience cohort with a deterministic selection rule.
 
 ## Commands
 
