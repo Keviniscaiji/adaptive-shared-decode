@@ -72,3 +72,5 @@ and the contention-calibrated dispatch follow-up with
 The former writes deterministic summary counts to `benchmarks/review-sweep.json`.
 The latter records the calibration observations, group membership, deadlines and
 individual latencies. The dispatch deadlines are recalibrated on each host.
+
+Run `python3 scripts/offset_baseline.py` to reproduce the keyframe-distance baseline on the enumerated trace and the 768 additional irregular conditions.
