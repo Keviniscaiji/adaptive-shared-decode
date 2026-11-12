@@ -1,28 +1,30 @@
-# 实施顺序
+# Implementation roadmap
 
-## 已准备
+This records the original research plan. See the README and manuscript for completed measurements and current scope.
 
-- 相关工作索引与明确的新意风险。
-- 小规模 GOP-aware 分组参考规划器及正确性检查。
-- FFmpeg 重复/共享解码基线和消费者帧摘要核对。
+## Prepared foundations
 
-## 第 1 周：判断值不值得做
+- Related-work index and explicit novelty risks.
+- A small GOP-aware reference grouping planner with correctness checks.
+- FFmpeg repeated/shared-decode baselines with per-consumer frame-digest verification.
 
-1. 确认真实下游任务是推理还是训练，媒体解码位置及现有共享机制。
-2. 用 profiler 分解 TPU idle；计算可重叠解码工作和无开销收益上限。
-3. 跑真实视频基线，固定数据/缓存/线程/采样语义。
-4. 完成 Scanner、VStore、Llama、NVP 的正文对照，特别检查异步共享与慢消费者处理。
+## Week 1: decide whether to proceed
 
-产出：bottleneck 图、sharing opportunity 图、强静态基线曲线，以及继续/否决决定。
+1. Identify inference versus training tasks, decoder placement, and existing reuse mechanisms.
+2. Profile TPU idle time and estimate overlapping decode work and a zero-overhead benefit bound.
+3. Run real-video baselines with fixed inputs, caches, thread settings, and sampling semantics.
+4. Compare the full Scanner, VStore, Llama, and NVP papers, especially asynchronous sharing and slow-consumer handling.
 
-## 第 2 周：最小真实机制
+Deliver bottleneck and sharing-opportunity plots, strong static-baseline curves, and a continue/reject decision.
 
-实现 GOP 窗口 decoder + 只读有界帧池 + 每消费者 cursor/credit + 取消/引用释放。首版可 CPU + 真实模型，后续替换 TPU consumer adapter。区分帧池和下游 batch 的缓冲预算；禁止无限队列和静默丢帧。
+## Week 2: implement the smallest real mechanism
 
-## 第 3 周：自适应控制
+Build a GOP-window decoder, read-only bounded frame pool, per-consumer cursors/credits, and cancellation/reference release. The first version can use CPU inference with real models before adding a TPU consumer adapter. Separate frame-pool and downstream-batch budgets. Do not use unbounded queues or silent frame dropping.
 
-先做简单阈值策略，基于实测 decode/copy/驻留成本做 merge/split。加入最小驻留时间和冷却期；通过反事实回放校准估计误差。仅在简单策略不足时引入更复杂优化。
+## Week 3: adaptive control
 
-## 第 4 周：固定 TPU 配额验证
+Start with simple merge/split thresholds based on measured decode, copy, and residency costs. Add minimum residency and cooldown periods. Calibrate estimation errors through counterfactual replay. Introduce more complex optimization only if simple policies are insufficient.
 
-真实模型、固定输入质量与 SLO，完成 B0/B1/B2/B3 比较与去掉内存控制、消费者隔离、TPU ready 信号的消融。报告失败区间；没有实际 TPU 数据时不得写 TPU 利用率提升结论。
+## Week 4: fixed-TPU-budget validation
+
+Use real models, fixed input quality, and fixed SLOs to compare B0/B1/B2/B3. Ablate memory control, consumer isolation, and TPU-ready feedback. Report failure regimes. Without real TPU measurements, make no TPU-utilization claim.

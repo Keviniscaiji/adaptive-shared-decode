@@ -1,21 +1,21 @@
-# MTAP 投稿准备
+# MTAP submission preparation
 
-按作者决定，目标为 **Multimedia Tools and Applications (MTAP)**，文章类型为 original research，定位为软件视频供给的可复现测量研究。尚未提交，无可靠依据估算个稿录用概率。
+The authors selected **Multimedia Tools and Applications (MTAP)**, with an original research article framed as a reproducible measurement study of software video supply. No submission has occurred, and no defensible individual-paper acceptance probability is available.
 
-[官方作者指南](https://link.springer.com/journal/11042/submission-guidelines)（2026-11-11 查阅）采用单盲审稿，摘要 150–250 词，4–6 个关键词，数字方括号引用。主稿保留作者署名，单位为 Google、Amazon、Inferact，国家均为 USA。使用 Springer Nature 官方 2024-12 模板，来源为 [LaTeX 作者支持](https://www.springernature.com/gp/authors/campaigns/latex-author-support)。源文件包生成时展开正文 input，形成单一 manuscript.tex。
+The [official author guidelines](https://link.springer.com/journal/11042/submission-guidelines), checked on 2026-11-11, specify single-blind review, a 150–250-word abstract, four to six keywords, and numbered bracketed citations. The main manuscript retains the authors and their confirmed affiliations: Google, Amazon, and Inferact, all in the USA. It uses the official December 2024 Springer Nature template from [LaTeX author support](https://www.springernature.com/gp/authors/campaigns/latex-author-support). Packaging expands source inputs into one manuscript.tex file.
 
-实质性生成式 AI 使用在 Methods 说明，包括实验设计、实现、分析和起草，以及 Gemini 复核。AI 工具不是作者；最终准确性、贡献和投稿声明须由真实作者负责。不会通过改写来规避检测工具。
+Substantive generative-AI assistance is disclosed in Methods, covering experimental design, implementation, analysis, drafting, and Gemini review. AI tools are not authors. Human authors remain responsible for accuracy, contributions, and submission declarations. Wording is not modified to evade detection tools.
 
-## 作者仍需确认的事项
+## Author checklist
 
-- 三位作者各自的城市，以及如适用的州。已确认国家为美国。
-- 资助：通讯作者已明确确认无资助，稿件已据此填写。
-- 真实的个人贡献及全体作者对最终稿和投稿的同意。共享第二作者顺序不代替贡献声明。
-- 确认未同时向其他期刊投稿；需要时按雇主的实际发表流程完成审核。
-- 在投稿系统附上实验附件。当前 GitHub 是私有库，不应以私人链接替代审稿人可访问的材料。
+- Supply each author's city and, where applicable, state. The country is confirmed as the USA.
+- Funding: the corresponding author explicitly confirmed no funding; the manuscript reflects this.
+- Confirm actual individual contributions and all-author approval of the final manuscript and submission. Shared second authorship does not substitute for a contribution statement.
+- Confirm that the manuscript is not simultaneously submitted elsewhere, and complete applicable employer publication procedures where required.
+- Attach the experimental supplement in the submission system. The current GitHub repository is private; its link does not replace reviewer-accessible materials.
 
-作者指南将个人贡献声明列为推荐项目；未获得确认前不编造该声明，也不在正文放入待填写占位句。正式投稿前需补齐所在地并由全体作者终审，建议另附真实贡献声明。Competing interests 与 Funding 按通讯作者本轮确认均填写为无。
+The guidelines recommend individual contribution statements. Unconfirmed contributions are not invented, and the manuscript contains no contribution placeholder. Complete the location metadata and obtain all-author approval before submission; a factual contribution statement is recommended. Funding and competing-interest declarations both reflect the corresponding author's confirmation that there are none.
 
-## 适配范围与限制
+## Fit and limitations
 
-贡献是等待成本、顺序回放核算、关键帧间距导致的策略排名变化，以及像素转换和视频长度如何改变真实 CPU 收益。不是首创共享解码，也不宣称提高 TPU 利用率。不以更少输出帧直接推断更少 CPU；不能从少量片段推断所有内容和生产集群。长视频与关键帧距离策略新增实测必须连同负结果报告。旧的 TOMM 推荐已由本次决定替代。
+The contribution concerns waiting costs, sequential replay accounting, policy-ranking changes with keyframe spacing, and the effects of conversion and video length on measured CPU. It does not introduce shared decoding or claim improved TPU utilization. Fewer outputs do not automatically imply lower CPU cost; a small corpus does not establish generality across content or production clusters. Long-video and distance-policy measurements must retain negative results. This venue decision supersedes the earlier TOMM recommendation.

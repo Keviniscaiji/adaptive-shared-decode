@@ -1,12 +1,12 @@
-# 第 2 轮：少解码是否也能更快交付？
+# Round 2: does less decoding also deliver results sooner?
 
-在同一台机器、同一条 120 帧 640×360 H.264 合成视频上回放三类到达。每个消费者取不同的 12 帧，各策略与独立运行的逐任务帧数和内容摘要核对。每组 7 次，组内策略顺序随机（seed 17）。这是 **105 次调度试验、315 个任务交付**，不是 105 条独立视频。
+Three arrival patterns are replayed on the same machine and the same synthetic 120-frame, 640×360 H.264 video. Each consumer requests a distinct set of 12 frames. Per-task frame counts and content digests are checked against independent runs. Each condition has seven repetitions, with randomized policy order within a repetition (seed 17). These are **105 scheduling trials and 315 task deliveries**, not 105 independent videos.
 
-每个 FFmpeg 进程使用一个解码线程，独立策略可并行运行三个进程。固定策略扫描 15/30/60 ms。自适应策略在 60 ms 窗口内，按已到达任务的最晚安全发车时间提前关闭窗口；预估服务时间取 5 次热缓存单任务运行的中位数。它不知道未来请求。每组完成时统一交付结果，无流式早交付。三个任务均扫描完整视频，但采样偏移不同，避免把输出帧完全相同误作共享的必要条件。
+Each FFmpeg process uses one decoder thread; the independent policy can run three processes concurrently. Fixed windows are 15, 30, and 60 ms. The adaptive policy caps a 60-ms window using the estimated latest dispatch time for already arrived tasks. Its service estimate is the median of five warm-cache single-task observations; future requests are unknown. Results are delivered at group completion, without early streaming delivery. All tasks scan the entire video but sample different offsets: identical output-frame sets are not required for sharing.
 
-场景：burst 在 0/8/16 ms 到达；urgent 在 0/40/50 ms 到达，首任务限时为校准值 +15 ms；separated 在 0/100/200 ms 到达。其他期限均为 1 s。下表总历时含到达偏移和等待。CPU 时间为 FFmpeg 子进程 user+system，不包括 Python；各时间列为 7 次中位数。超时为 21 次交付中的总数。
+Burst arrivals occur at 0/8/16 ms; urgent arrivals at 0/40/50 ms, with the first task's deadline set to the calibration value plus 15 ms; separated arrivals occur at 0/100/200 ms. Other deadlines are one second. Makespan includes arrival offsets and waiting. CPU is FFmpeg child-process user plus system time, excluding Python. Timing columns show medians of seven repetitions. Misses count all 21 deliveries per condition.
 
-|场景|策略|总历时 ms|FFmpeg CPU ms|解码输出帧|超时数|
+|Scenario|Policy|Makespan (ms)|FFmpeg CPU (ms)|Emitted frames|Deadline misses|
 |---|---|---:|---:|---:|---:|
 |burst|independent|156.1|375.2|360|0|
 |burst|fixed15|165.3|239.3|240|0|
@@ -24,8 +24,8 @@
 |separated|fixed60|392.1|352.9|360|0|
 |separated|adaptive|390.7|354.8|360|0|
 
-**解释。** 突发场景的 30 ms 窗口仅扫描一次，CPU 消耗减少，但并发独立策略更早完成整批。紧急场景中，按单任务中位数估时并仅留下这段服务时间不足以保护紧急请求：自适应 7 次重复均发生超时。分散到达时，等待不产生复用，三次解码照常发生。不能据此为复杂控制器辩护。
+**Interpretation.** The 30-ms burst window scans once and reduces CPU, but concurrent independent readers finish the batch sooner. In the urgent case, reserving only median single-task service time fails to protect the request: the adaptive rule misses its deadline in all seven repetitions. With separated arrivals, waiting provides no reuse and all three decodes still occur. These results do not justify a complex controller.
 
-**适用范围。** 热文件缓存；每组启动新的 FFmpeg 进程，包含 RGB 输出、管道传输和摘要开销；机器允许同时使用多个 CPU 核。三个策略使用相同的单进程线程配置，但使用的总 core-seconds 不同。无持久 worker、无稀疏 seek、无真实模型、无 TPU、无慢消费者帧池。单视频和七次计时不足以估计生产尾延迟。该结果推翻的是“减少重复解码必然降低完成时间”的推断，不足以否定有界内存和 TPU 输入饥饿时的共享价值。
+**Scope.** The file cache is warm; each group launches new FFmpeg processes. End-to-end timing includes RGB output, pipe transport, and hashing, whereas the child-CPU metric excludes Python work. Multiple CPU cores are available. Policies use the same per-process thread settings but consume different total core-seconds. There are no persistent workers, sparse seeks, real models, TPUs, or slow-consumer pixel pools in this experiment. One video and seven repetitions cannot estimate production tail latency. The result refutes the inference that reducing repeated decoding necessarily lowers completion time; it does not rule out sharing benefits under bounded memory and TPU input starvation.
 
-[原始逐次记录](../benchmarks/window-trials.json) · [实验脚本](../scripts/window_experiment.py) · [投稿门槛](journal.md)
+[Raw trial records](../benchmarks/window-trials.json) · [Experiment script](../scripts/window_experiment.py) · [Submission criteria](journal.md)

@@ -1,47 +1,47 @@
-# 研究提案
+# Research proposal
 
-## 问题与假设
+## Problem and hypothesis
 
-同一资产可能触发场景分类、OCR、视频 embedding、动作识别等任务（示例，不是对实际内部流水线的描述）。这些消费者的到达时间、采样位置和处理速度不同。独立解码会重复工作；始终共享则可能扩大帧驻留、耦合快慢消费者，或者为了凑共享批而延误 TPU 的下一批输入。
+One asset can trigger scene classification, OCR, video embeddings, and action recognition. These are illustrative tasks, not a description of an internal production pipeline. Consumers differ in arrival time, requested positions, and processing speed. Independent decoding repeats work; unconditional sharing can increase pixel residency, couple fast and slow consumers, or delay the next TPU input batch while waiting to form a group.
 
-核心假设：在解码/预处理供给不足的区间，按短期系统状态选择共享边界，比始终独立或始终共享更能提高固定 TPU 配额下的 SLO 内完成量。若推理本身始终饱和，该假设不适用。
+The central hypothesis is that, when decoding or preprocessing limits supply, choosing sharing boundaries from short-term system state can improve completions within the SLO under a fixed TPU allocation relative to always-independent or always-shared operation. This hypothesis does not apply when inference itself remains saturated.
 
-## 三个可证伪问题
+## Three falsifiable questions
 
-- H1：相同视频的重复 GOP 解码占有可观 CPU/媒体设备时间；共享节省超过查表、引用管理、拷贝和调度开销。
-- H2：到达偏移、消费者速度差和内存预算使最优共享策略随负载变化；一个调好参数的静态共享策略不能覆盖全部区间。
-- H3：这些供给差异确实影响 TPU 的输入饥饿与有效产出；CPU 解码加速不能代替 H3 证据。
+- H1: Repeated GOP decoding consumes material CPU or media-device time, and sharing saves more than lookup, reference management, copying, and scheduling cost.
+- H2: Arrival offsets, consumer speed differences, and memory budgets change the preferred policy; one tuned static sharing policy cannot cover every regime.
+- H3: These supply differences affect TPU input starvation and useful completions. Faster CPU decoding is not evidence for H3.
 
-## 范围
+## Scope
 
-首版：离线/近线视觉推理；不可变压缩视频；保持每个任务原有帧、分辨率、色彩及模型输出语义。先在单主机上证明机制，再扩展解码服务到 TPU worker 的网络边界。训练和在线请求属于后续扩展，不混在首轮评估。
+The initial scope is offline or nearline visual inference on immutable compressed videos, preserving each task's requested frames, resolution, colors, and model-output semantics. Establish the mechanism on one host before extending it across the network boundary between a decode service and TPU workers. Training and online requests are later extensions, not part of the first evaluation.
 
-首版不做神经 codec、共享模型 backbone、降低采样率或改变模型精度；这些会改变收益来源。
+The initial design excludes neural codecs, shared model backbones, reduced sampling rates, and altered model precision, which change the source of any benefit.
 
-## 设计
+## Design
 
-1. **需求注册表**：资产及版本、视频流 ID、显示时间戳/帧映射、所需帧、采样规则、输出格式、deadline、任务版本和消费者 credit。
-2. **GOP 访问计划**：由真实随机访问点与依赖关系建立解码区间。稀疏请求也可能需要解码前缀；不将所选帧数量当成解码帧数量。开放 GOP、B 帧重排和 VFR 需由实际 decoder 处理。
-3. **有界帧池**：原生像素输出只读；每消费者独立 cursor/credit；最后一个引用释放后回收。resize、crop、normalize 按精确变换键另行复用；不得静默用低分辨率替换高分辨率输入。
-4. **分组控制**：同一兼容资产的任务可即时合并、延后少量等待、独立解码，或在慢分支落后后拆分重解码。冷启动成本与滞回阈值必须计入，避免反复切换。
-5. **供给控制**：根据 ready-batch 队列和 TPU input-wait 的短期观测限制解码超前量。不要仅按“共享命中率”决策。
-6. **正确性与失败处理**：键含资产版本、decoder/色彩参数与时间戳规则；独立 ACK、任务幂等、取消时释放引用。重试不能让共享帧池提前释放，也不能复制统计有效完成量。
+1. **Demand registry:** asset/version, stream ID, presentation-timestamp/frame mapping, required frames, sampling rule, output format, deadline, task version, and consumer credits.
+2. **GOP access plan:** build decode intervals from actual random-access points and dependencies. Sparse requests can still require prefix decoding; selected frames are not equivalent to decoded frames. The decoder must handle open GOPs, B-frame reordering, and variable frame rate.
+3. **Bounded frame pool:** read-only native pixels, separate cursors/credits per consumer, and reclamation after the final reference is released. Reuse resize, crop, and normalization results only under exact transformation keys. Never silently substitute lower-resolution inputs.
+4. **Grouping control:** compatible tasks can merge immediately, wait briefly, decode independently, or split and replay when a branch falls behind. Charge startup and switching costs; use hysteresis to avoid repeated switching.
+5. **Supply control:** bound decode lookahead using short-term ready-batch and TPU input-wait observations. Sharing hit rate alone is insufficient.
+6. **Correctness and failures:** include asset versions, decoder/color parameters, and timestamp rules in compatibility keys. Use independent acknowledgements, idempotent tasks, and reference release on cancellation. Retries must neither reclaim shared frames prematurely nor double-count useful completions.
 
-## 决策模型（研究规格，不是已实现算法）
+## Decision model: research specification, not an implemented algorithm
 
-对共享组 G 估计独立与共享的解码工作差 ΔD，额外输出拷贝/网络 C、保留内存 M、等待引入的延迟 L 和切换成本 S。可用带预算约束的短窗口优化：
+For a sharing group G, estimate the independent/shared decode-work difference ΔD, additional copy/network cost C, retained memory M, waiting latency L, and switching cost S. A short-window optimization subject to resource budgets could minimize:
 
-`min predicted TPU input-idle + λd decode work + λc transfer + λm byte-seconds + λl deadline misses + λs switching`
+`predicted TPU input-idle + λd decode work + λc transfer + λm byte-seconds + λl deadline misses + λs switching`
 
-λ 需要统一单位或无量纲化，并在验证集固定；不是任意调到某个工作负载获胜。峰值主机内存、TPU HBM、每任务 deadline、最低服务份额为独立约束。预测误差大时退回保守独立/静态共享策略。
+Weights require consistent units or normalization and must be fixed using validation data, rather than adjusted to win each workload. Peak host memory, TPU HBM, per-task deadlines, and minimum service shares are separate constraints. Large prediction errors should trigger a conservative independent or static-sharing fallback.
 
-仓库规划器仅实现一个可审计的局部成本分组模型，未实现该闭环优化。其 ready_time 是上游准备完成时间，不是未来到达预测；全局资源冲突和截止时间保证仍需真实调度器。
+The repository planner implements only an auditable local grouping-cost model, not this feedback loop. Its `ready_time` represents upstream preparation completion, not predicted future arrivals. Global resource contention and deadline guarantees require a real scheduler.
 
-## 最危险的反例
+## Important counterexamples
 
-- TPU 没有等输入：共享不能创造额外 TPU 计算容量。
-- 独立任务已利用 OS page cache：不能把磁盘缓存效果算成共享解码收益。
-- 任务处理同一视频但不同时间区间：原始输入相同不等于有重叠解码工作。
-- 慢消费者使帧长期驻留，拷贝/网络开销抵消节省。
-- 固定窗口共享 + 队列已经足够：复杂自适应控制不值得成为主贡献。
-- 共享后丢帧或改变颜色变换导致“变快”：这是无效比较。
+- A TPU that never waits for input gains no additional compute capacity from sharing.
+- Independent tasks already benefit from the OS page cache; disk-cache effects must not be counted as decode-sharing gains.
+- Tasks can process the same asset at disjoint positions, with no overlapping decode work.
+- Slow consumers can hold pixels long enough for memory, copy, or network costs to erase savings.
+- A fixed sharing window and queue may suffice, leaving little value for a complex adaptive controller.
+- Apparent speedups caused by dropping frames or changing color transformations are invalid comparisons.

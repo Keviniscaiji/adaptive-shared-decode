@@ -1,50 +1,50 @@
-# 实验与否决标准
+# Experimental plan and rejection criteria
 
-以下为预定验证方案；不是已经取得的实验结果。
+This is the prospective validation plan, not a report of completed experiments.
 
-## 第一关：实际瓶颈
+## Gate 1: establish the bottleneck
 
-采集已获授权且脱敏的 trace，至少跨正常和峰值区间。所需字段：任务/资产匿名 ID、资产版本、到达/ready/dispatch/完成时刻、帧/PTS 请求、GOP 区间、decoder CPU 时间、读取与拷贝字节、驻留内存、模型 batch、TPU 完成事件与 input-wait。记录 clocks 和硬件配置。不可将全部 idle 默认解释为数据饥饿。
+Collect authorized, de-identified traces covering ordinary and peak periods. Required fields include anonymous task/asset IDs, asset versions, arrival/ready/dispatch/completion times, frame/PTS requests, GOP intervals, decoder CPU time, bytes read/copied, retained memory, model batches, TPU completion events, and input wait. Record clock semantics and hardware configuration. Do not classify all idle time as input starvation.
 
-画出重复解码比例、可共享窗口覆盖率、任务偏移分布、每阶段服务时间及 TPU input-wait 分解。先计算理想无开销共享的上限；若上限也不具实际价值，则停止。
+Plot repeated decode work, coverage of sharing opportunities, arrival offsets, stage service times, and TPU input-wait components. First calculate an ideal zero-overhead sharing bound; stop if even that bound has no practical value.
 
-## 公平基线
+## Fair baselines
 
-| 基线 | 必须满足 |
+| Baseline | Requirements |
 |---|---|
-| B0 独立解码 + 有界预取 | 与其他方案同样调好 batch/CPU 线程、预取、编译缓存；不能用故意同步的弱基线。 |
-| B1 静态共享 | decode once + 每消费者有界队列；扫描窗口/队列大小，在验证集选参数。 |
-| B2 共享帧 LRU/TTL | 显式预算、命中/拷贝统计，体现“只是缓存就够了”的反例。 |
-| B3 本方案 | 同样资源/语义，计入模型、控制器、复制和重解码的全部成本。 |
-| O 理想共享参考 | 全知或无开销假设必须标出；仅作上限/差距诊断，不能作为可部署基线。 |
+| B0: independent decoding with bounded prefetch | Tune batches, CPU threads, prefetch, and compilation caches equally. Do not use a deliberately synchronous weak baseline. |
+| B1: static sharing | Decode once with bounded per-consumer queues. Sweep window and queue sizes and select parameters on validation data. |
+| B2: shared-frame LRU/TTL | Explicit budgets and hit/copy accounting test whether ordinary caching suffices. |
+| B3: proposed policy | Match resources and semantics; include model, controller, copying, and replay costs. |
+| O: ideal sharing reference | Label omniscient or zero-overhead assumptions. Use only to diagnose bounds and gaps, not as a deployable baseline. |
 
-第一轮只比较媒体供给策略，保持 TPU 调度和模型 batching 固定；第二轮再做联合调度消融，避免无法归因。
+Initially vary media-supply policies while holding TPU scheduling and model batching fixed. Evaluate joint scheduling in a separate ablation to preserve attribution.
 
-## 工作负载矩阵
+## Workload matrix
 
-- 任务数 1/2/4/8；帧需求重叠从零到完全重叠。
-- 到达偏移从同时到超过缓存驻留期；消费者速度差 1×/2×/10×。
-- 短/长 GOP、B 帧、VFR、不同分辨率；codec 逐步增加，不预设所有硬件支持。
-- 主机内存、CPU decoder、网络带宽与 TPU 数量分别限制。
-- 低负载、接近饱和、突发、取消/失败重试及单个慢分支。
-- 高重叠供给受限场景应获益；低重叠、推理受限场景应保持有限退化。
+- One, two, four, or eight tasks; frame overlap from none to complete.
+- Arrival offsets from simultaneous to beyond cache residency; consumer speed ratios of 1×, 2×, and 10×.
+- Short/long GOPs, B-frames, variable frame rate, and multiple resolutions. Add codecs incrementally without assuming universal hardware support.
+- Independently constrain host memory, CPU decoders, network bandwidth, and TPU count.
+- Low load, near saturation, bursts, cancellation/retries, and one slow branch.
+- Expect gains in high-overlap, supply-limited cases and bounded degradation in low-overlap or inference-limited cases.
 
-## 指标
+## Metrics
 
-主指标：在相同质量和 SLO 下，每 TPU chip-hour 的有效任务完成量。异构任务按类型分别报告，不通过增加简单任务掩盖困难任务饥饿；若使用权重，预先固定且报告未加权结果。
+The primary metric is useful completions per TPU chip-hour at fixed quality and SLO. Report heterogeneous tasks separately; do not hide starvation by adding easy tasks. If weights are used, fix them in advance and also report unweighted results.
 
-辅助：端到端 p50/p95/p99、deadline miss、TPU input-wait、设备 busy（与有效计算分开）、CPU core-seconds、实际解码帧/依赖帧、峰值和 byte-seconds 内存、网络/拷贝字节、重新解码次数、切换次数及每类公平性。
+Secondary metrics include end-to-end p50/p95/p99, deadline misses, TPU input wait, device busy time distinguished from useful computation, CPU core-seconds, actual output/dependency frames, peak and byte-second memory, network/copy bytes, replay counts, switching counts, and per-class fairness.
 
-冷/热编译、冷/热文件缓存分开。JAX 等异步框架只在需要的测量边界同步；仅测 enqueue 时间会高估吞吐，逐操作强制同步又会毁掉异步。稳态、启动和系统 drain 全部说明。
+Separate cold/warm compilation and file-cache conditions. Synchronize asynchronous frameworks such as JAX only at necessary measurement boundaries. Enqueue-only timing overstates throughput; synchronization after every operation destroys asynchronous execution. Describe startup, steady state, and drain separately.
 
-## 正确性
+## Correctness
 
-消费者获得的资产版本、PTS、帧内容及预处理配置必须与独立基线一致。相同解码后端先用逐帧摘要核对；不同硬件解码器如有数值差异，预先规定像素容差并补充模型指标。模型输出质量、所需帧完整性和取消语义不可省略。
+Consumers must receive the same asset version, timestamps, pixels, and preprocessing configuration as the independent baseline. Use per-frame digests with the same backend. If different hardware decoders introduce numerical differences, specify pixel tolerances in advance and also assess model outputs. Preserve output quality, required-frame completeness, and cancellation semantics.
 
-## 否决与继续
+## Continue or reject
 
-可以先预注册一个团队可调整的工程门槛，例如相对最强可行静态基线的有效吞吐提高 ≥10%，且不增加允许范围外的 p99/内存/质量损失；这个 10% 是决策门槛示例，不是预测或行业标准。
+A team may preregister an engineering threshold, such as at least 10% more useful throughput than the strongest feasible static baseline without unacceptable p99, memory, or quality degradation. This 10% is an illustrative decision threshold, not a prediction or industry standard.
 
-若仅降低 CPU 成本而 TPU goodput 不变，收缩为媒体供给成本优化；若只有极端合成重叠场景有效，不主张生产可行；若调好的 B1/B2 达到相同表现，则停止复杂控制器方向。
+If CPU cost falls but TPU goodput does not improve, narrow the contribution to media-supply cost. If only extreme synthetic overlap benefits, do not claim production applicability. If tuned B1/B2 policies match performance, stop pursuing a complex controller.
 
-最少重复 5 个随机种子或独立回放窗口，报告配对差异和区间。样本单位用完整视频/工作负载窗口；同一视频内帧不能当作独立生产样本。
+Use at least five random seeds or independent replay windows in this prospective evaluation. Report paired differences and intervals. Use whole videos or workload windows as sampling units; frames within one video are not independent production samples.

@@ -1,22 +1,22 @@
-# 验证状态
+# Verification status
 
-日期：2026-11-05。
+Historical snapshot: 2026-11-05. See the README and MTAP revision audit for subsequent experiments.
 
-| 主张 | 状态 |
+| Claim | Status |
 |---|---|
-| 媒体数据流、分支队列、异步 TPU 执行已有基础工作 | 已核对一手资料；见 related-work.md。 |
-| 简单共享解码足以成为新论文贡献 | 不支持；已有基础机制和直接相邻工作。 |
-| 自适应共享存在未解决的新意 | 候选假设；需进一步正文对照，未证实首次。 |
-| 规划器按兼容键和 GOP 前缀进行小规模精确分组 | 有单元测试；局部代价模型不等同真实端到端调度。 |
-| FFmpeg 单次解码分发与重复解码的所需帧一致 | 可由 benchmark_decode.py 实测；结果必须绑定机器和配置。 |
-| 能提高 TPU 利用率/生产吞吐 | 未验证：本地没有 TPU、生产 trace 或真实模型。 |
-| 内部存在大量重复解码、decode 是主要瓶颈 | 未知：用户仅提供 TPU 紧缺及异步调度背景。 |
+| Media dataflow, branch queues, and asynchronous TPU execution have precedents | Checked against primary sources; see related-work.md. |
+| Simple decode sharing is sufficient novelty for a paper | Unsupported; established mechanisms and directly adjacent systems exist. |
+| Adaptive sharing has an unresolved novel contribution | A candidate hypothesis requiring full-paper comparison, not an established priority claim. |
+| The planner performs small-scale exact grouping using compatibility keys and GOP prefixes | Unit-tested; the local cost model is not an end-to-end scheduler. |
+| Single-decode fan-out and repeated FFmpeg decoding deliver identical requested frames | Testable with benchmark_decode.py; findings must be tied to hardware and configuration. |
+| TPU utilization or production throughput improves | Unverified: no local TPU, production traces, or real models were available. |
+| Internal duplicate decoding is substantial and decoding is the main bottleneck | Unknown: the supplied context established TPU scarcity and asynchronous scheduling only. |
 
-仓库中合成工作负载只用于机制验证。FFmpeg 基线是同步解码/分发基线，不是完整自适应流水线。所有生产收益、论文接收概率、加速倍数都不作保证。
+Synthetic workloads establish mechanisms only. The original FFmpeg baseline is synchronous decoding/fan-out, not a complete adaptive pipeline. No production benefit, acceptance probability, or speedup is guaranteed.
 
-## 本地实际执行
+## Executed local checks
 
-- `python3 -m unittest discover -s tests -v`：11 项检查通过，覆盖 GOP 前缀、版本隔离、到达偏移、内存拆分、不遗漏/重复请求及 deadline 影响。
-- 示例规划成功：前三个相近到达任务归为一组，迟到任务独立执行。这是分析成本模型输出，不是实测性能。
-- `python3 scripts/benchmark_decode.py --repeats 5 --output /tmp/shared-decode-baseline.json`：完成 5 次交替顺序测量，所有消费者帧摘要逐次一致。原始记录见 [local-baseline.json](../benchmarks/local-baseline.json)。
-- 本机合成视频中，独立路径串行启动三个 decoder；中位端到端时间约 0.2174 秒，共享单 decoder 约 0.0731 秒，比例约 2.98。这个比例包含进程启动与 Python 分发/摘要，不能解释为纯解码加速、相对并发独立基线的收益或 TPU 加速。样本短、输入高度重叠，无统计泛化结论。
+- `python3 -m unittest discover -s tests -v`: 11 checks passed, covering GOP prefixes, version isolation, arrival offsets, memory-driven splitting, request completeness/uniqueness, and deadlines.
+- The example planner grouped the first three closely arriving tasks and handled the late task independently. This is analytical cost-model output, not measured performance.
+- `python3 scripts/benchmark_decode.py --repeats 5 --output /tmp/shared-decode-baseline.json`: five alternating-order measurements completed, with matching consumer digests in every trial. Raw records: [local-baseline.json](../benchmarks/local-baseline.json).
+- On the local synthetic clip, the independent path launched three decoders serially. Median end-to-end times were approximately 0.2174 s independently and 0.0731 s with one shared decoder, a ratio of about 2.98. This includes process startup and Python fan-out/hashing. It is not a pure decode speedup, a benefit against concurrent independent readers, or a TPU speedup. The short, highly overlapping sample supports no statistical generalization.
