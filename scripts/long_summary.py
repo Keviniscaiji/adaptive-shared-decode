@@ -29,7 +29,7 @@ def main():
     ax.plot([xpos-.055,xpos+.055],[st.median(vals)]*2,color=col,lw=2.5)
   ax.axhline(1,color='gray',ls='--',lw=.8);ax.set_title(f'Keyframe interval {g}');ax.set_xticks(range(4),['Natural\n144\nframes','Natural\n600\nframes','Film\n6 s','Film\n120 s']);ax.grid(axis='y',alpha=.2)
  axs[0].set_ylabel('Process CPU / independent readers');fig.legend(*axs[0].get_legend_handles_labels(),fontsize=10.5,loc='upper center',ncol=2,frameon=False);fig.tight_layout(rect=(0,0,1,.84))
- fig.savefig('paper/figures/long.pdf');fig.savefig('paper/figures/long.png',dpi=180);plt.close(fig)
+ fig.savefig('paper/figures/long.pdf');plt.close(fig)
  for family in ('natural','bbb'):
   for frames in ((144,600) if family=='natural' else (144,2880)):
    for g in (8,48):

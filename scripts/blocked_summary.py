@@ -25,7 +25,7 @@ def main():
    r=next(x for x in out if x['gop']==g and x['block']==b)
    ax.plot([i+(b-1)*.12 for i in range(4)],[r['ratios'][p] for p in policies],linestyle='none',marker=mark,markersize=5,label=f'Block {b+1}')
   ax.axhline(1,color='gray',ls='--',lw=.8);ax.set_title(f'Keyframe interval {g}');ax.set_xticks(range(4),labels);ax.grid(axis='y',alpha=.2)
- axs[0].set_ylabel('CPU / bracketing independent mean');fig.legend(*axs[1].get_legend_handles_labels(),fontsize=10,loc='upper center',ncol=3,frameon=False);fig.tight_layout(rect=(0,0,1,.85));fig.savefig('paper/figures/blocked-film.pdf');fig.savefig('paper/figures/blocked-film.png',dpi=180)
+ axs[0].set_ylabel('CPU / bracketing independent mean');fig.legend(*axs[1].get_legend_handles_labels(),fontsize=10,loc='upper center',ncol=3,frameon=False);fig.tight_layout(rect=(0,0,1,.85));fig.savefig('paper/figures/blocked-film.pdf')
  for g in (8,48):
   group=[x for x in out if x['gop']==g]
   print(g,'CPU medians',{p:round(st.median(x['ratios'][p] for x in group),4) for p in policies},'anchor drift',[round(x['anchor_ratio']-1,4) for x in group])

@@ -1,9 +1,0 @@
-{
-  "costs": {"gop_frames": 30, "max_wait_ms": 15},
-  "requests": [
-    {"id":"classify","asset":"synthetic-video","version":"v1","stream":"video:0","decode_config":"rgb24:reference","frames":[0,15,30,45],"ready_ms":0,"deadline_ms":500},
-    {"id":"embedding","asset":"synthetic-video","version":"v1","stream":"video:0","decode_config":"rgb24:reference","frames":[0,15,30,45],"ready_ms":4,"deadline_ms":500},
-    {"id":"ocr","asset":"synthetic-video","version":"v1","stream":"video:0","decode_config":"rgb24:reference","frames":[15,45],"ready_ms":8,"deadline_ms":500},
-    {"id":"late-task","asset":"synthetic-video","version":"v1","stream":"video:0","decode_config":"rgb24:reference","frames":[0,30],"ready_ms":100,"deadline_ms":600}
-  ]
-}

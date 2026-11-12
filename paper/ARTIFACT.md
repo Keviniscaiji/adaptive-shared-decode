@@ -1,10 +1,10 @@
 # Reproducing the manuscript
 
-The PDF is generated from the ACM single-column manuscript source. Five vector figures come from trial records. The anonymous review copy is manuscript.pdf. The named copy is signed.pdf, built from signed.tex. signed-source.zip includes author metadata.
+The manuscript uses the Springer Nature journal template. Seven vector figures are generated from archived trial records. The canonical manuscript is `paper/manuscript.pdf`, built from `paper/manuscript.tex`.
 
 ## Data and environment
 
-Use Python 3.10+ on a POSIX host, FFmpeg with libx264, and PyAV, NumPy, and Matplotlib. The retention runs used Python 3.14.8, av 19.0.2 and NumPy 2.5.4. Figures used Matplotlib 3.11.2. FFmpeg version and machine metadata for the grouping experiment are recorded in its JSON. Use Tectonic or a LaTeX installation with acmart and BibTeX.
+Use Python 3.10+ on a POSIX host, FFmpeg with libx264, and PyAV, NumPy, and Matplotlib. The retention runs used Python 3.14.8, av 19.0.2 and NumPy 2.5.4. Figures used Matplotlib 3.11.2. FFmpeg version and machine metadata for the grouping experiment are recorded in its JSON. Use Tectonic or a LaTeX installation with BibTeX and the bundled Springer class and bibliography style.
 
 Acquire the validation MP4 files listed by name and SHA-256 under `inputs` in `benchmarks/retention.json` from the [official Perception Test release](https://github.com/google-deepmind/perception_test). The source recordings are attributed to the Perception Test creators and distributed separately by them. No video redistribution is required. The 16 selected filenames can be reconstructed from the 119 clips in the local validation subset used for the experiment. The published manifest fixes the cohort independently of access to that subset. It is a convenience cohort with a deterministic selection rule.
 
@@ -12,7 +12,8 @@ Acquire the validation MP4 files listed by name and SHA-256 under `inputs` in `b
 
 From the repository root, put the 16 unmodified files in a local directory called `data`.
 
-    python3 -m unittest discover -s tests -v
+    python3 scripts/verify_long.py
+    python3 scripts/verify_tables.py
     python3 scripts/window_experiment.py /tmp/grouping.json
     python3 scripts/retention.py data /tmp/retention.json --manifest benchmarks/retention.json
     python3 scripts/seek_experiment.py data /tmp/seek.json
@@ -21,9 +22,9 @@ From the repository root, put the 16 unmodified files in a local directory calle
 
 The plotting command reads the archived measurements in benchmarks/. Timing varies on re-execution. The window harness recalibrates its urgent deadline on the local machine. The retention and indexed benchmarks verify consumer digest equality. The indexed experiment uses the first eight entries of the retention manifest, checks source hashes and re-encodes in a temporary directory. Hardware decoders, trained inference models and TPU traces are outside this artifact. The two CPU visual operators are deterministic measurement probes.
 
-## Files for the author
+## Artifact contents
 
-manuscript.pdf is the signed MTAP main manuscript; anonymous.pdf is an optional anonymized copy. submission-source.zip contains the TeX source, BibTeX, and the figure PDFs. supplementary.zip contains executable experiment and figure scripts, the trial data and this reproduction note. MTAP uses single-blind review; use the signed main manuscript. Check the live journal portal for author identity, funding, disclosures, conflicts and article type when submitting. There has been no journal submission.
+`manuscript.pdf` is the signed main manuscript. `submission-source.zip` contains a single expanded TeX file, the bibliography, Springer template files, and vector figures. `supplementary.zip` contains experiment and plotting scripts, raw records, manuscript sources, figures, and this reproduction guide. The supplement can be extracted into a separate directory and used without Git history.
 
 ## Next-use policy comparison
 
@@ -126,8 +127,8 @@ supports the checksum API. Conversion CPU is process CPU measured around array
 conversion calls, not a hardware-isolated conversion counter.
 
 Supplement caption: Executable decode-sharing experiments, public-source
-identifiers and hashes, per-trial results, figure-generation scripts, and the
-independent review adjudication. Raw third-party videos are not included.
+identifiers and hashes, per-trial results, figure-generation scripts, and reproduction
+instructions. Raw third-party videos are not included.
 
 ### Timing-drift follow-up on the two-minute film
 
