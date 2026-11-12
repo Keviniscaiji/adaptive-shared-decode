@@ -43,3 +43,17 @@
 |[NVP，CVPR 2026](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Neural-Centric_Video_Processing_Pipeline_for_Unified_Multi-Task_Inference_CVPR_2026_paper.html)|多个视觉任务共享学习到的视频表示。|它改变表示，本研究保持媒体与模型输入语义；不能将两者的吞吐直接比较。|
 
 **判定：原始宽题重复度高。** 尚值得检验的问题是：当恢复慢消费者需要重解码，而保留帧会挤压其他任务的内存时，下游 ready-batch 水位能否帮助选择释放/重算，使更多任务按时完成？本轮只实现了截止时间控制的合并窗口，尚未实现帧池、慢消费者拆分或 TPU 反馈。不能据此声明新机制已优于上述系统。
+
+## MTAP revision: interpretation of the distance baseline
+
+The keyframe-distance rule is an inexpensive dependency-cost heuristic: retain
+frames farthest from their preceding indexed access point, breaking ties by
+next use. Dependency-aware video-read costing is already established by VSS;
+future-aware decoded-pixel retention is already present in Vidformer. We do not
+claim these principles or the distance heuristic as unprecedented inventions.
+The new comparison tests whether the earlier two-rule selector omits useful
+admissions and whether modeled output savings survive real RGB24 CPU costs.
+Longer prefixes also test whether the ranking was induced by terminal cache
+drain. No head-to-head comparison with the complete VSS, Vidformer or
+Switchboard engine is claimed; comparing isolated policy rules must remain
+explicit in the paper and cover letter.

@@ -32,3 +32,16 @@ Gemini 3.8 Flash compared the original ten entries and cited sentences to the pr
 As an artifact check, all 16 source hashes matched and the salted filename sort over the available 119 validation clips reproduced the archived 16 in order. The offset baseline totals and the timestamp-only HD ratios reproduced from the released scripts and records. The signed copy’s address footnote also contained doubled commas from empty country fields. The revised footnote uses the supplied organizations and email addresses. Author locations for submission metadata remain unspecified.
 
 In a separate web spot-check Gemini reported the correct VideoEdge byline and pp. 115–131, but supplied an incorrect IEEE document number. The verified [IEEE record](https://ieeexplore.ieee.org/document/8567661/) is 8567661. Gemini found the shorter proceedings-index form “Adrià Recasens” for Perception Test; the PDF byline used here reads “Adrià Recasens Continente.” Gemini could not retrieve Switchboard and inferred that its DOI did not exist. Both the [publisher article](https://www.sciencedirect.com/science/article/pii/S0167739X26004024) and the [Crossref DOI record](https://api.crossref.org/works/10.1016/j.future.2026.108768) identify that exact paper. The failed lookup is not evidence against its existence.
+
+
+## MTAP update, 2026-11-11
+
+The status comments above describe the November 9 snapshot. The new revision
+adds real CPU runs of the distance policy and contiguous 1080p prefixes up to
+120 seconds. Source files, pixel checks and results are in the long-video
+artifact; timing drift on the single film prompted a separately archived
+bracketed follow-up. These additions do not establish production or accelerator
+performance. The published-work list now contains eleven numbered references;
+Vidformer remains explicitly attributed as a linked preprint in the main text,
+following MTAP's distinction between published and unpublished references.
+The shared bibliography retains all twelve metadata entries for provenance.

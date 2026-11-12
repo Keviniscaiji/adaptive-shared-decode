@@ -7,6 +7,8 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
+plt.rcParams.update({'font.size':11,'pdf.fonttype':42})
+Path('paper/figures').mkdir(parents=True,exist_ok=True)
 rows=json.loads(Path('benchmarks/next-use.json').read_text())['rows']
 times=defaultdict(list)
 outputs={}
@@ -17,7 +19,7 @@ for r in rows:
     assert outputs.setdefault(kk,r['outputs'])==r['outputs']
 assert len(times)==8*3*6*2*3 and all(len(v)==3 for v in times.values())
 clips=sorted({k[0] for k in times})
-fig,axes=plt.subplots(1,2,figsize=(7.6,2.85),layout='constrained')
+fig,axes=plt.subplots(1,2,figsize=(6,3.1),layout='constrained')
 summary=[]
 for x,g in enumerate((1,8,48)):
     reductions=[]; ratios=[]

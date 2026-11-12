@@ -23,7 +23,7 @@ The plotting command reads the archived measurements in benchmarks/. Timing vari
 
 ## Files for the author
 
-manuscript.pdf is the review copy. submission-source.zip contains the TeX source, BibTeX, and the figure PDFs. supplementary.zip contains executable experiment and figure scripts, the trial data and this reproduction note. The single-column anonymous setting is a preparation choice. Check the live journal portal for author identity, funding, disclosures, conflicts and article type when submitting. There has been no journal submission.
+manuscript.pdf is the signed MTAP main manuscript; anonymous.pdf is an optional anonymized copy. submission-source.zip contains the TeX source, BibTeX, and the figure PDFs. supplementary.zip contains executable experiment and figure scripts, the trial data and this reproduction note. MTAP uses single-blind review; use the signed main manuscript. Check the live journal portal for author identity, funding, disclosures, conflicts and article type when submitting. There has been no journal submission.
 
 ## Next-use policy comparison
 
@@ -74,3 +74,77 @@ The latter records the calibration observations, group membership, deadlines and
 individual latencies. The dispatch deadlines are recalibrated on each host.
 
 Run `python3 scripts/offset_baseline.py` to reproduce the keyframe-distance baseline on the enumerated trace and the 768 additional irregular conditions.
+
+## MTAP long-video and keyframe-distance CPU comparison
+
+The new experiment uses three original Perception Test sources (600 frames each)
+and a continuous 120-second prefix of Big Buck Bunny (2880 frames at 24 fps).
+No clip looping, concatenation, spatial upscaling or frame-rate conversion is used.
+The 144-frame comparison prefix is decoded from the same longer encoded asset.
+Two closed GOP settings, 8 and 48, disable B-frames and scene-cut access points.
+
+Big Buck Bunny source: Blender Foundation (2008), CC BY 3.0,
+https://www.bigbuckbunny.org/ . The original 1920x1080 H.264 MOV was obtained from
+https://archive.org/download/big_buck_bunny_1080p_h264.mov/big_buck_bunny_1080p_h264.mov
+because the Blender download host returned an access challenge. The manifest
+records its SHA-256 and each derived asset's SHA-256; the raw videos are not
+redistributed in this repository. Credit: (c) copyright 2008, Blender Foundation /
+www.bigbuckbunny.org. License: https://creativecommons.org/licenses/by/3.0/ .
+
+    python3 scripts/prepare_long.py data /path/to/bbb.mov /tmp/asd-long-input
+    mkdir -p /tmp/asd-long-output
+    docker run --rm --network none --cpuset-cpus 0,1 --memory 2g --read-only --tmpfs /tmp -e PYTHONDONTWRITEBYTECODE=1 -v "$PWD/scripts:/work/scripts:ro" -v "$PWD/shared_decode:/work/shared_decode:ro" -v /tmp/asd-long-input:/inputs:ro -v /tmp/asd-long-output:/output -w /work asd-hd-revision:1 python scripts/long_experiment.py /inputs /output/long.json
+    cp /tmp/asd-long-output/long.json benchmarks/long.json
+    python3 scripts/long_summary.py
+    python3 scripts/long_table.py
+
+Each of 80 unique policy/asset/horizon cases first verifies full RGB hashes and
+presentation timestamps. The 240 timed trials exclude hashing, retain timestamp
+checks, and include RGB conversion, pool handling, decoder creation and policy
+planning. Index construction, encoding and reference generation are excluded.
+The data are warm-cache, serialized producer/follower supply measurements, not
+an end-to-end asynchronous service. Samples are every four frames; follower lag
+is six ticks; capacity is two RGB frames. Decoder slice threading, affinity and
+memory limits match the earlier 1080p experiment. All policies process the same
+pixels. Three repetitions are reduced within each clip; the three natural clips
+and the single animated-film case study are reported separately. Repetition is
+not an independent content sample. Retained payload excludes transient arrays
+and codec reference surfaces.
+
+The offset rule retains the sample farthest from its preceding keyframe; ties
+prefer earlier next use. It does not estimate marginal replay cost conditional
+on the follower cursor. It is a heuristic, not an optimal decoder scheduler.
+
+For the long-video extension, `benchmarks/long-environment.json` records the
+executed container image ID, Python version and encoding FFmpeg build. The
+original Docker recipe uses a floating Python base tag; an exact historical
+image rebuild is not guaranteed solely by that tag. PyAV and NumPy versions are
+pinned, and the executed runtime library versions are stored with the trial data.
+The input file hash now uses streaming I/O; this changes only untimed preparation,
+not the timed algorithm used for the archived results. Python 3.12 in the container
+supports the checksum API. Conversion CPU is process CPU measured around array
+conversion calls, not a hardware-isolated conversion counter.
+
+Supplement caption: Executable decode-sharing experiments, public-source
+identifiers and hashes, per-trial results, figure-generation scripts, and the
+independent review adjudication. Raw third-party videos are not included.
+
+### Timing-drift follow-up on the two-minute film
+
+After noticing substantial spread among identical-rule executions in the initial
+film pass, we specified a separate three-block follow-up at both GOP settings.
+Each block runs an independent reader, all four retention policies in a seeded
+random order, then another independent reader. The policy CPU denominator is
+the arithmetic mean of that block's two independent anchors. All 36 runs and all
+six blocks are retained, regardless of anchor drift or policy result; the initial
+240-run data are not discarded or overwritten. Pixel correctness was already
+established on these exact assets and policies; the follow-up checks PTS and
+model output counts. This normalization does not guarantee removal of nonlinear
+within-block host variation. Blocks are timing repetitions on one film, not new
+content samples.
+
+Run the same container command with `scripts/blocked_film.py /inputs
+/output/blocked-film.json`, then copy the output into `benchmarks/` and run
+`python3 scripts/blocked_summary.py` and `python3 scripts/blocked_text.py`. Run this pass serially after other decode
+experiments. Its seed is 1112, separate from the first pass. The original image,
+CPU affinity, memory limit, codec settings and 720-sample trace are unchanged.

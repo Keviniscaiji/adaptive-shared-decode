@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\caption{Bracketed two-minute film follow-up. Entries are medians of three within-block CPU ratios. Drift is the largest percentage difference between a block's two independent anchors, relative to its smaller anchor. All blocks are retained.}
+\label{tab:blocked}
+\centering\small
+\begin{tabular}{rrrrrr}
+\toprule
+$G$ & Earliest & Recent & Distance & Selector & Max. drift \\
+\midrule
+8 & 0.869 & 0.985 & 0.885 & 0.901 & 7.3\% \\
+48 & 0.962 & 0.995 & 0.932 & 0.958 & 6.4\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/blocked-film.pdf}
+\caption{Every point is one block on the same film, normalized to its own bracketing independent-reader mean. Symbol shapes distinguish blocks; Dist. denotes keyframe-distance admission. These repetitions characterize timing variation on one asset; they are not independent content samples or population confidence intervals.}
+\label{fig:blocked}
+\end{figure}
+
+Table~\ref{tab:blocked} and Figure~\ref{fig:blocked} report the follow-up. At intervals 8 and 48, median distance/independent ratios are 0.885 and 0.932. For the identical-rule negative control at interval 8, within-block selector/earliest ratios range from 1.000 to 1.039, compared with the initial unblocked ratio of 1.391. Distance still emits fewer frames at interval 8 (2,880 versus 3,136 for earliest), but its median normalized CPU is higher than earliest's 0.869. Small differences among retention policies overlap the residual same-rule timing variation, so these runs do not establish significant CPU separation between those policies. In the bracketed interval-eight trials, distance has 180 hits versus 206 for earliest, requiring 26 extra follower conversions. Its conversion-call CPU exceeds earliest by 53--78 ms within a block, while total CPU differs by 322--465 ms. These process-wide timer intervals do not isolate all causes of the gap. Seek frequency, picture-dependent decode cost and conversions are candidate explanations for differences between count and CPU; these trials do not isolate their causal contributions. Bracketing improves the visibility of baseline variation, but does not establish physical-core isolation or transferability to another machine.

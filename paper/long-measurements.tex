@@ -1,0 +1,25 @@
+\begin{table}[ht]
+\caption{Longer-prefix CPU comparison, normalized to independent readers. Each source/policy uses the median of three repetitions; natural-source entries are medians of three source ratios, while film entries are one source ratio. Values below one favor retention. Initial film timings at $G=8$ exhibit temporal imbalance; the bracketed follow-up below checks stability.}
+\label{tab:long}
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Source & Frames & $G$ & Earliest & Recent & Distance & Selector \\
+\midrule
+Natural & 144 & 8 & 0.872 & 0.983 & 0.832 & 0.870 \\
+Natural & 144 & 48 & 0.951 & 0.969 & 0.920 & 0.967 \\
+Natural & 600 & 8 & 0.873 & 0.989 & 0.841 & 0.898 \\
+Natural & 600 & 48 & 0.965 & 0.991 & 0.918 & 0.965 \\
+Film & 144 & 8 & 0.890 & 1.162 & 0.872 & 0.930 \\
+Film & 144 & 48 & 0.932 & 0.930 & 0.870 & 0.924 \\
+Film & 2880 & 8 & 0.795 & 1.165 & 1.066 & 1.106 \\
+Film & 2880 & 48 & 0.973 & 0.993 & 0.917 & 0.967 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:long} and Table~\ref{tab:long} show the timed comparison. All 80 correctness runs match full RGB reference hashes; all 240 timed runs reproduce their verified counts and the independent replay model. The distance rule reduces total outputs from 750 to 598 at $G=8$ and from 1,122 to 1,022 at $G=48$ on the 600-frame prefixes. On the two-minute film, the corresponding independent/distance counts are 3,600/2,880 and 5,400/4,920. These are schedule-dependent counts shared by any content with the same access-point structure, rather than additional independent empirical samples.
+
+On the three 600-frame natural clips, median distance/independent CPU ratios are 0.841 and 0.918 at intervals 8 and 48. The two-minute film ratios are 1.066 and 0.917, respectively. The initial film ratios, especially at interval 8, are affected by the timing instability examined below and are not causal policy estimates.
+
+Length also changes the candidate ranking. At $G=48$, earliest/recent outputs are 266/262 for 144 frames, 1,106/1,114 for 600 frames, and 5,300/5,392 for 2,880 frames. The static $G>LS$ rule would choose recent in all three cases, while the two-rule selector switches to earliest for the longer cases. Specifically at $G=48$, recent saves only eight outputs relative to independent readers at each of these three horizons; at $G=8$, it saves five (180/175, 750/745, and 3,600/3,595 independent/recent). Its fixed-lag steady-production hit count is zero at this budget. All two hits occur during the drain; their fraction of follower requests tends to zero as the horizon grows. The distance baseline explores useful admissions outside the selector's two candidates. However, its 56 losses in the earlier 768-condition irregular count comparison and the absence of irregular timed long-video trials preclude treating it as universally preferable.

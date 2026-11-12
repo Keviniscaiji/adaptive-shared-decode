@@ -1,12 +1,15 @@
-Dear Editors of ACM Transactions on Multimedia Computing, Communications, and Applications,
+Dear Editors of Multimedia Tools and Applications,
 
-Please consider “When Does Sharing a Video Decode Pay Off? Waiting, Retention, and Sequential Replay” for review. The manuscript studies a decision faced by video services that apply several analyses to one compressed asset. It measures how waiting to form a group changes CPU cost and completion time, then examines which pixels to retain when an ordered consumer lags behind.
+Please consider “When Does Sharing a Video Decode Pay Off? Waiting, Retention, and Sequential Replay” as an original research article.
 
-Our main result is a reversal in policy ranking. Protecting more requested frames can cause more decoder work when a late cache miss extends a forward replay. Allowing indexed seeks changes which misses matter. The paper derives an output-count prediction and checks it against software decoding on real video content with controlled keyframe intervals. A replication on native 1080p material in a resource-limited Linux guest compares a static GOP/lag rule with the trace selector and reports exceptions. The supporting artifact includes per-trial measurements, frame identity checks, input hashes and figure-generation scripts.
+The manuscript studies the host-side costs of supplying identical video frames to multiple consumers. It separates waiting to combine requests from retaining pixels for a lagging consumer, derives a replay-output identity, and measures how keyframe spacing, pixel conversion and clip length change policy rankings. A keyframe-distance admission baseline is compared with earliest retention, recent retention, trace-based selection and independent readers using real software decoders. The supplementary artifact contains source identifiers, correctness checks, per-trial measurements and plotting scripts.
 
-We believe these findings are relevant to readers designing multimedia processing pipelines and resource managers.
+The contribution is a reproducible measurement and work-accounting study. We do not claim to introduce cross-query decode reuse or to demonstrate accelerator throughput gains. We explicitly describe the limits of the Linux guest, small content sample and controlled consumer schedules. Generative AI assistance is disclosed in Methods.
+
+We believe the findings are relevant to readers building multimedia analytics pipelines and managing their computational and memory costs.
 
 Sincerely,
 Kaiwen Gong
+Google, USA
 Corresponding author
 kaiwengong1122@gmail.com

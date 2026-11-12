@@ -60,13 +60,13 @@ def verify(item, expected, hash_pixels):
         assert hashlib.sha256(item[1]).hexdigest() == expected[1]
 
 
-def trial(path, keys, gop, lag, policy, reference, hash_pixels=True):
+def trial(path, keys, gop, lag, policy, reference, hash_pixels=True, *, samples=SAMPLES, stride=STRIDE, capacity=CAP):
     start = time.process_time()
     if policy == 'selector':
         rule = min(('recent', 'earliest'), key=lambda p: replay_outputs(
-            fallback_requests(lag, CAP, p, SAMPLES, STRIDE), keys))
+            fallback_requests(lag, capacity, p, samples, stride), keys))
     elif policy == 'static':
-        rule = static_rule(gop, lag, STRIDE)
+        rule = static_rule(gop, lag, stride)
     else:
         rule = policy
     plan = time.process_time() - start
@@ -75,16 +75,21 @@ def trial(path, keys, gop, lag, policy, reference, hash_pixels=True):
     with ExitStack() as stack:
         producer = Reader(path, stack, keys)
         follower = None
-        for tick in range(SAMPLES + lag):
-            if tick < SAMPLES:
-                item = producer.read(tick * STRIDE)
+        for tick in range(samples + lag):
+            if tick < samples:
+                item = producer.read(tick * stride)
                 verify(item, reference[tick], hash_pixels)
                 if rule != 'independent':
-                    if len(pool) == CAP and rule == 'recent':
-                        del pool[min(pool)]
-                    if len(pool) < CAP:
+                    if rule == 'offset':
                         pool[tick] = item
-                        peak = max(peak, sum(v[1].nbytes for v in pool.values()))
+                        if len(pool) > capacity:
+                            victim = min(pool, key=lambda i: (i * stride - max(k for k in keys if k <= i * stride), -(i + lag), -i))
+                            del pool[victim]
+                    if len(pool) == capacity and rule == 'recent':
+                        del pool[min(pool)]
+                    if rule != 'offset' and len(pool) < capacity:
+                        pool[tick] = item
+                    peak = max(peak, sum(v[1].nbytes for v in pool.values()))
             index = tick - lag
             if index >= 0:
                 if index in pool:
@@ -93,7 +98,7 @@ def trial(path, keys, gop, lag, policy, reference, hash_pixels=True):
                 else:
                     if follower is None:
                         follower = Reader(path, stack, keys)
-                    item = follower.read(index * STRIDE)
+                    item = follower.read(index * stride)
                 verify(item, reference[index], hash_pixels)
         readers = [producer] + ([follower] if follower else [])
         outputs = sum(r.outputs for r in readers)

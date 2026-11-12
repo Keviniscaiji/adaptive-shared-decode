@@ -1,7 +1,6 @@
 """Rank pixels by distance from the preceding keyframe, breaking ties by next use."""
 from pathlib import Path
 import json
-from next_use import schedule
 from shared_decode.selection import replay_outputs
 
 def outputs(frames,due,gop,cap):
@@ -21,6 +20,7 @@ def outputs(frames,due,gop,cap):
     return replay_outputs(frames,keys)+replay_outputs(missing,keys)
 
 if __name__=='__main__':
+    from next_use import schedule
     original={g:outputs(list(range(0,45,4)),list(range(6,18)),g,2) for g in (1,8,48)}
     rows=json.loads(Path('benchmarks/static-sweep.json').read_text())
     compared=[]

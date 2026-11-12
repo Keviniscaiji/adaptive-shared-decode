@@ -1,52 +1,45 @@
 # Adaptive Shared Decode
 
-多任务异步视频流水线的自适应共享解码研究。Research scaffold, not a production runtime.
+**When Does Sharing a Video Decode Pay Off? Waiting, Retention, and Sequential Replay**
 
-## 研究问题
+面向 **Multimedia Tools and Applications (MTAP)** 准备的软件视频供给测量论文。研究共享解码的等待成本、有界像素保留、关键帧依赖和真实 CPU 收益。这里的 decode 是媒体解码，不是 LLM token decoding。本仓库没有生产内部数据，也未测得或声称 TPU 利用率提升。
 
-在同一视频上运行多个独立视觉任务时，如何根据任务到达偏移、GOP 依赖、输出帧需求、消费者速度和内存预算，动态选择共享解码或独立解码，从而提高固定 TPU 配额下的有效吞吐？
+[署名主稿](paper/manuscript.pdf) · [可编辑投稿源文件](paper/submission-source.zip) · [实验附件](paper/supplementary.zip) · [复现说明](paper/ARTIFACT.md) · [投稿信](paper/cover-letter.txt)
 
-这里的 decode 指 H.264/HEVC/VP9/AV1 等媒体解码，不是 LLM token decoding。假设解码发生在 CPU 或专用媒体设备上，TPU 执行下游模型；实际部署位置尚待测量。共享解码本身不会减少相同任务的模型 FLOPs。如果 TPU 已持续饱和，收益可能只体现在 CPU 成本和容量，而非 TPU 吞吐。
+## 证据与范围
 
-## 当前判断
+- Dispatch：105 次 FFmpeg 实测，以及 42 次期限/竞争校准后续试验。
+- Retention：16 段公开视频、480 次逐像素一致的有界保留实验。
+- Indexed replay：8 段视频、360 次受控 GOP 实验，以及精确小规模枚举。
+- Next-use：2,592 次真实解码对照；只比较保留规则，不冒充 Vidformer 完整系统对照。
+- Native 1080p：Linux guest 内 180 次带哈希校验计时和 180 次不计哈希的敏感性实验。
+- MTAP 扩展：关键帧距离策略的真实 CPU 对照；三段自然视频延长到 600 帧，一部动画使用连续两分钟。240 次计时与 80 次逐像素验证，短前缀来自同一编码文件；另以 36 次前后基准分块复测检查长影片的时间漂移。见 `benchmarks/long.json` 与 `paper/long-results.tex`。
 
-**有条件值得做；创新性尚未证实。** 不应把“decode once, fan out”或“增加异步队列”作为贡献。最有希望的切口是：有界共享窗口 + 消费者隔离 + 面向 TPU 输入饥饿的在线控制，并与强静态共享基线比较。
+输出帧数不等于 CPU 时间。颜色转换、seek、策略开销和视频结束时的缓存排空均可能改变排名。Linux 容器运行在共享的 Apple M1 Pro 主机上，不是隔离的物理服务器；控制 tick 也不代表真实异步服务的时间。单部动画的长视频结果按案例报告。
 
-截至 2026-11-05，已检索并核对一手论文/官方资料。详见 [相关工作](docs/related-work.md)、[提案](docs/proposal.md)、[实验与否决标准](docs/experiments.md)、[验证记录](docs/verification.md)。本仓库不含内部代码、业务 trace、真实模型或生产指标。
-
-## 可运行内容
+## 复现入口
 
 ```sh
 python3 -m unittest discover -s tests -v
-python3 -m shared_decode.planner examples/requests.json
-python3 scripts/benchmark_decode.py --repeats 3 --output /tmp/shared-decode-baseline.json
+python3 scripts/verify_long.py
+python3 scripts/long_summary.py
+python3 scripts/long_table.py
+python3 scripts/blocked_summary.py
+python3 scripts/blocked_text.py
+python3 scripts/package_paper.py
+tectonic paper/manuscript.tex
 ```
 
-前两个命令仅需 Python 3.10+ 标准库。基线实验另外需要 PATH 中的 ffmpeg / ffprobe 及 libx264。
+绘图需要 matplotlib；真实解码采用文档中固定 PyAV/NumPy 版本的 Linux 镜像。原始素材下载、哈希、重新编码、容器资源约束和运行命令见 [ARTIFACT.md](paper/ARTIFACT.md)。`scripts/verify_long.py` 对照工作量模型检查全部新增记录；它不会重新生成 CPU 数据。
 
-- `shared_decode/planner.py`：至多 8 个已到达请求的小规模精确分组参考实现。比较独立、全共享和成本驱动分组，考虑真实兼容键、GOP 前缀依赖与单组驻留预算。**不是在线调度器，也不预测 TPU 吞吐。**
-- `scripts/benchmark_decode.py`：生成测试视频，实际运行 FFmpeg，对比重复解码与单次解码后分发；核对每个消费者收到的帧摘要。共享路径包含 Python 分发开销。**不包含 TPU 或背压。**
-- `examples/requests.json`：合成输入，用于说明规划 API，不能作为生产收益证据。
-- `docs/roadmap.md`：从测量、真实帧池到 TPU 验证的实施顺序。
+`paper/manuscript.tex` 是维护用模块化源文件；投稿 ZIP 自动展开为单一 TeX 主文件，包含官方 Springer 类文件、参考文献样式和矢量图。`paper/anonymous.pdf` 为可选匿名阅读版；MTAP 单盲审稿使用署名主稿。
 
-## 论文定位（暂定）
+## 审核与投稿状态
 
-**Adaptive Decode Sharing for Asynchronous Multi-Task Video Pipelines**
+[参考文献存在性核对](docs/citation-audit.md) · [MTAP/Gemini 修订核对](docs/mtap-review.md) · [相关工作与差异](docs/related-work.md) · [投稿要求及待确认事项](docs/journal.md)
 
-希望验证的贡献：在相同输入、模型、质量、TPU 数量和端到端 SLO 下，自适应共享能够比独立解码和有界静态共享完成更多有效任务，同时控制内存与长尾。尚无任何加速倍数或 TPU 利用率提升结论。
+已按作者确认使用 Google、Amazon、Inferact，国家美国，无资助、无利益冲突。城市/州、真实个人贡献和全体作者最终确认仍需补齐。尚未向期刊提交；GitHub 私有链接不代替审稿人可访问的附件。
 
-## 第二轮：并发与期限
+OpenAI Codex 与 Google Gemini 的实质性使用在稿件 Methods 中披露。实验值来自执行记录，模型输出与实测值分开标识；不以 AI 审核代替作者责任或正式同行评审。
 
-[查重对照](docs/related-work.md) · [参考文献 BibTeX](references.bib) · [窗口实验](docs/window-results.md) · [目标期刊与投稿门槛](docs/journal.md)
-
-运行：`python3 scripts/window_experiment.py /tmp/window-trials.json`。需要 POSIX 系统、Python 和含 libx264 的 FFmpeg。不同机器上的校准与时延会不同。原始记录：[105 次运行](benchmarks/window-trials.json)。
-
-## 英文审稿稿与复现材料
-
-[论文 PDF](paper/manuscript.pdf) · [LaTeX 源文件包](paper/submission-source.zip) · [实验附件](paper/supplementary.zip) · [复现说明](paper/ARTIFACT.md) · [投稿信](paper/cover-letter.txt)
-
-论文聚焦 host 侧的解码与交付权衡。新增 480 次原始视频保留实验与 360 次 indexed-seek 实验，采用具有独立游标的两种确定性视觉操作。原始逐次结果在 benchmarks/。用给定采样与滞后选择策略是受控机制验证，不能据此声称生产 TPU 的吞吐收益。
-
-The [next-use comparison](paper/next-use-results.tex) evaluates equal-budget policies on six irregular declared schedules and eight public clips. See the [artifact instructions](paper/ARTIFACT.md) for the raw trials, digest checks and paired CPU analysis.
-
-The [1080p replication and static-policy sweep](paper/hd-results.tex) report measured CPU, RGB pool size and failures of a one-comparison GOP/lag rule. Reproduction commands are in the [artifact guide](paper/ARTIFACT.md).
+原始研究方向和小规模精确分组原型保留在 [proposal](docs/proposal.md)、[roadmap](docs/roadmap.md) 和 `shared_decode/planner.py` 中，供后续真实异步/加速器验证使用，不属于已完成的生产验证结论。
