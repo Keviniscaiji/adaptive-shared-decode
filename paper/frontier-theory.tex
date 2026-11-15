@@ -1,7 +1,12 @@
 \subsection{An exact offline retention reference}
 The last-miss accounting also provides a reference for how much improvement is possible beyond choosing between two fixed rules. Consider strictly increasing sampled positions $x_i$, produced at tick $i$, and a single follower with known nondecreasing consumption ticks $d_i\ge i$. All retained pixels have equal size. Admission precedes consumption at each tick, so a retained sample occupies a slot on the inclusive interval $[i,d_i]$. Admission is possible only at production; a fallback reader does not populate the shared pool. These assumptions match the controlled trace model, not arbitrary asynchronous execution.
 
-\paragraph{Suffix reduction.} There exists a feasible output-minimizing schedule that retains only a suffix of the requested samples within each GOP. To prove this, take any feasible schedule and identify its last missed sample in each GOP. Remove every retained sample preceding that miss. The last miss and therefore the GOP's output cost remain unchanged, while occupancy can only decrease. The remaining retained samples form a suffix; an entirely hit GOP retains its full request list. Admissions subsequently evicted before use can likewise be omitted. Applying this operation to every GOP proves existence of a suffix-form optimum. It does not imply uniqueness or CPU optimality.
+\begin{proposition}[Suffix reduction]\label{prop:suffix}
+Under the stated admission, reader and single-follower assumptions, there exists a feasible output-minimizing schedule that retains only a suffix of the requested samples within each GOP.
+\end{proposition}
+\begin{proof}
+To prove this, take any feasible schedule and identify its last missed sample in each GOP. Remove every retained sample preceding that miss. The last miss and therefore the GOP's output cost remain unchanged, while occupancy can only decrease. The remaining retained samples form a suffix; an entirely hit GOP retains its full request list. Admissions subsequently evicted before use can likewise be omitted. Applying this operation to every GOP proves existence of a suffix-form optimum. \end{proof}
+The proposition does not imply uniqueness or CPU optimality.
 
 This reduction permits an exact offline dynamic program. For each GOP, enumerate the suffix choices and their output savings. At a GOP boundary, represent a partial schedule by the sorted release times of its still-retained samples and its accumulated saving. Check each candidate suffix against capacity at all production ticks, then discard release times preceding the next GOP's first production. Two histories with the same outstanding release times impose identical future occupancy constraints, so retain only the history with greatest saving. Enumeration covers every suffix combination; state merging preserves the best feasible continuation. Together with the reduction, this establishes optimality for emitted outputs. The number of states may grow combinatorially with capacity and overlapping lifetimes.
 
@@ -12,6 +17,22 @@ This reduction permits an exact offline dynamic program. For each GOP, enumerate
 \]
 where $S$ is the set of retained hits and $\lambda$ represents a conversion penalty in output-equivalent units. Producer cost is constant. This is a linear surrogate, not a measured CPU model: frame complexity, seeks, codec state and allocation may have additional costs.
 
-An exact reference for this surrogate processes production decisions individually. Its state contains outstanding release times and the last declared missed position $m$ in the current GOP. On entering a GOP beginning at $k$, reset $m=k-1$. Bypassing sample $x_i$ adds $x_i-m+\lambda$ and replaces $m$ by $x_i$; retaining it adds release time $d_i$ if capacity permits, with no immediate objective cost. Remove releases strictly before the current tick. The miss increments telescope to the last-miss output count in each GOP, and equal states have identical future transitions. Keeping the lowest accumulated cost per state is therefore exact for $J_\lambda$. This construction allows non-suffix hits and requires the full declared schedule.
+\begin{proposition}[Conversion-aware state sufficiency]\label{prop:weighted}
+For the same declared trace, outstanding release times and the last missed position in the current GOP suffice to compute an exact minimum of $J_\lambda$ by dynamic programming.
+\end{proposition}
+\begin{proof}
+An exact reference for this surrogate processes production decisions individually. Its state contains outstanding release times and the last declared missed position $m$ in the current GOP. On entering a GOP beginning at $k$, reset $m=k-1$. Bypassing sample $x_i$ adds $x_i-m+\lambda$ and replaces $m$ by $x_i$; retaining it adds release time $d_i$ if capacity permits, with no immediate objective cost. Remove releases strictly before the current tick. The miss increments telescope to the last-miss output count in each GOP, and equal states have identical future transitions. Keeping the lowest accumulated cost per state is therefore exact for $J_\lambda$. \end{proof}
+This construction allows non-suffix hits and requires the full declared schedule.
 
 The resulting references apply classical state-space dynamic programming to this retention model. We claim neither a new general caching paradigm nor a universally optimal CPU scheduler. Their role is to quantify the gap left by inexpensive policies and separate replay reduction from conversion avoidance.
+
+\paragraph{Output-optimal tie control.} Setting $\lambda=1/(n+1)$ minimizes follower outputs first and misses second. Output differences are integers, whereas the maximum change in the penalty is $n/(n+1)<1$. Thus a conversion benefit cannot outweigh even one extra output. This control distinguishes gains from choosing a better output-optimal schedule from gains that require trading outputs for conversions.
+
+\begin{proposition}[Surrogate stability interval]\label{prop:stability}
+Let $(D_0,M_0)$ be the lexicographically minimum feasible pair of follower outputs and misses. For each feasible pair $(D,M)$ with $M<M_0$, form $(D-D_0)/(M_0-M)$. Let $\lambda_* $ be the smallest such ratio, or $+\infty$ if none exists. Then $(D_0,M_0)$ minimizes $D+\lambda M$ for every $0\le\lambda\le\lambda_*$. If $\lambda_*<\infty$, some feasible pair is strictly better for every $\lambda>\lambda_*$.
+\end{proposition}
+\begin{proof}
+Pairs with at least $M_0$ misses cannot improve on $(D_0,M_0)$ because $D_0$ is the minimum output count. A pair with fewer misses is no better exactly when $D-D_0\ge\lambda(M_0-M)$. Intersect these inequalities over all feasible pairs. At the smallest boundary a competing pair ties, and above it that pair is strictly better.
+\end{proof}
+
+The artifact computes nondominated $(D,M)$ pairs by extending the production-decision dynamic program with total misses in its state and retaining the minimum output count for each state. Final dominated pairs are discarded. Integer counts yield exact rational boundaries. This is a standard multiobjective extension, used here to distinguish calibration that changes a retention decision from calibration that leaves an output-optimal pair optimal. The certificate concerns the declared trace and linear surrogate; it does not bound real CPU error or sensitivity to unannounced requests.

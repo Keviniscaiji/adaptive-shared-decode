@@ -11,12 +11,14 @@ authors:
     given-names: Bo
 repository-code: "https://github.com/Keviniscaiji/adaptive-shared-decode"
 url: "https://github.com/Keviniscaiji/adaptive-shared-decode"
-abstract: "Code and per-trial measurements for a study of shared video decoding, bounded pixel retention, keyframe-aware replay, and measured CPU costs."
+abstract: "Exact offline frame-retention references, rational conversion-weight stability intervals, and per-trial measurements of keyframe-aware replay and process CPU costs."
 keywords:
   - shared video decoding
   - multi-task video analytics
   - frame caching
   - reproducible measurement
+  - offline optimization
+  - video analytics
 preferred-citation:
   type: unpublished
   authors:
@@ -26,7 +28,7 @@ preferred-citation:
       given-names: Ruihao
     - family-names: Pang
       given-names: Bo
-  title: "Shared Video Decoding for Multi-Task Analytics: CPU Costs of Waiting, Retention, and Replay"
+  title: "Decode-Aware Frame Retention for Video Analytics: Exact Offline References and CPU Trade-offs"
   year: 2026
   notes: "Unpublished research manuscript."
   url: "https://github.com/Keviniscaiji/adaptive-shared-decode"

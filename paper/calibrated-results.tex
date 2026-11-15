@@ -1,0 +1,17 @@
+\subsection{Calibrated CPU evaluation across sources}\label{sec:calibrated}
+We next test whether valuing conversions changes real CPU cost beyond choosing a better output-optimal schedule. The experiment uses all three natural 600-frame, native 1080p sources from the longer-input study, each at GOP intervals 8 and 48. A calibration schedule (seed 93000) and two evaluation schedules (seeds 93001 and 93002) each choose 60 ordered positions. Delays are drawn from 1--12 ticks and adjusted to maintain follower order. The two-slot budget and producer-first event order are unchanged. Calibration and evaluation use different declared schedules on the same asset; this is not calibration transfer to unseen content.
+
+Two independent-reader calibration probes per asset estimate $\alpha=(T_{\mathrm{CPU}}-T_{\mathrm{RGB}})/D$ and $\beta=T_{\mathrm{RGB}}/N_{\mathrm{RGB}}$. We set $\lambda=\operatorname{median}(\beta)/\operatorname{median}(\alpha)$ before timing either evaluation schedule. The estimate is deliberately simple: $\alpha$ includes seek, startup and control costs, while $\beta$ times conversion calls rather than isolated hardware work. The coefficient is not refit to evaluation timings.
+
+We compare next-use, keyframe distance, cursor-adjusted distance, the output reference, the lexicographic output-then-miss reference, and the calibrated weighted reference. The cursor rule replaces distance from a GOP start with the immediate output distance from the greater of that start and the follower's current position plus one. It ignores interactions among future misses. Its uniform per-miss conversion term does not affect within-pool ranking. The lexicographic control uses $\lambda=1/(n+1)$ and requires no timing calibration.
+
+All 84 policy/asset/evaluation-schedule combinations, including independent readers, receive separate full RGB-hash and timestamp checks. Three blocks per asset/schedule run an independent anchor, the six policies in randomized order, and a second independent anchor. All 288 timed runs retain timestamp checks, exclude hashing and include planner execution. Twelve calibration probes are additional. All 36 timing blocks are retained. CPU ratios use the mean of the two anchors within the same block; medians reduce blocks within a source/schedule, then the two schedules within a source, and finally the three sources. These repetitions do not create additional independent content samples.
+
+\input{calibrated-measurements}
+\input{calibrated-findings}
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/calibrated.pdf}
+\caption{Calibrated CPU evaluation. Each marker is one source/schedule median over three bracketed blocks; colors identify source IDs, hollow markers use seed 93001 and filled markers seed 93002. Black horizontal marks are medians after reducing schedules within source. No population confidence interval is implied by three sources. Output, Lex. and Weighted denote the exact output, lexicographic and calibrated-surrogate references.}
+\label{fig:calibrated}
+\end{figure}

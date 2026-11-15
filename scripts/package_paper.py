@@ -28,9 +28,9 @@ def main():
         for path in files:
             archive.write(path, path.relative_to(PAPER))
 
-    supplement = PAPER / 'supplementary.zip'
+    supplement = PAPER / 'ESM_1.zip'
     with ZipFile(supplement, 'w', ZIP_DEFLATED) as archive:
-        for folder in ('scripts', 'shared_decode', 'benchmarks', 'experiments'):
+        for folder in ('scripts', 'shared_decode', 'benchmarks', 'experiments', 'tests'):
             for path in sorted((ROOT / folder).rglob('*')):
                 if path.is_file() and '__pycache__' not in path.parts and path.suffix not in ('.pyc', '.mp4'):
                     archive.write(path, path.relative_to(ROOT))
@@ -39,7 +39,7 @@ def main():
                 archive.write(path, path.relative_to(ROOT))
         for path in sorted((PAPER / 'figures').glob('*.pdf')):
             archive.write(path, path.relative_to(ROOT))
-        for name in ('README.md', 'CITATION.cff', 'paper/ARTIFACT.md', 'docs/frontier.md'):
+        for name in ('README.md', 'CITATION.cff', 'paper/ARTIFACT.md', 'docs/frontier.md', 'docs/calibrated.md'):
             archive.write(ROOT / name, name)
 
     for path in (source, supplement):

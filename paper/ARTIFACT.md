@@ -1,6 +1,6 @@
 # Reproducing the manuscript
 
-The manuscript uses the Springer Nature journal template. Eight vector figures are generated from archived trial records. The canonical manuscript is `paper/manuscript.pdf`, built from `paper/manuscript.tex`.
+The manuscript uses the Springer Nature journal template. Nine vector figures are generated from archived trial records. The canonical manuscript is `paper/manuscript.pdf`, built from `paper/manuscript.tex`.
 
 ## Data and environment
 
@@ -24,7 +24,7 @@ The plotting command reads the archived measurements in benchmarks/. Timing vari
 
 ## Artifact contents
 
-`manuscript.pdf` is the signed main manuscript. `submission-source.zip` contains a single expanded TeX file, the bibliography, Springer template files, and vector figures. `supplementary.zip` contains experiment and plotting scripts, raw records, manuscript sources, figures, and this reproduction guide. The supplement can be extracted into a separate directory and used without Git history.
+`manuscript.pdf` is the signed main manuscript. `submission-source.zip` contains a single expanded TeX file, the bibliography, Springer template files, and vector figures. `ESM_1.zip` contains experiment and plotting scripts, raw records, manuscript sources, figures, and this reproduction guide. The supplement can be extracted into a separate directory and used without Git history.
 
 ## Next-use policy comparison
 
@@ -157,3 +157,17 @@ The root README maps research questions to the corresponding raw records and har
 ## Exact offline references
 
 See `docs/frontier.md` for assumptions, proof, reproduction commands and related models. `benchmarks/frontier.json` and `benchmarks/weighted-frontier.json` contain synthetic output/surrogate experiments; `benchmarks/frontier-cpu.json` contains the separate single-source 1080p CPU pilot. Run `python3 scripts/verify_frontier.py` to reconcile the pilot's output counts and bracketed timing groups. Run the documented Linux container with `python scripts/frontier_cpu.py /inputs /output/frontier-cpu.json` to repeat the pilot. Its inputs are the unchanged long-input variants. The CPU pilot uses only the output-minimizing reference; weighted-planner CPU benefits have not been measured.
+
+## Calibrated cross-source experiment and stability certificates
+
+`docs/calibrated.md` specifies the fixed design and calibration limitations. The harness `scripts/calibrated_cpu.py` uses the unchanged long-input variants and the existing Linux image. Calibration uses seed 93000; evaluation uses seeds 93001 and 93002. Execute it inside the documented container as `python scripts/calibrated_cpu.py /inputs /output/calibrated-cpu.json`. Copy the completed output into `benchmarks/`, then run:
+
+    python3 scripts/verify_calibrated.py
+    python3 scripts/calibrated_summary.py
+    python3 scripts/tradeoff_analysis.py
+    python3 scripts/calibrated_figure.py
+    python3 -m unittest discover -s tests -v
+
+Verification checks all calibration arithmetic, expected output/hit counts, pixel-validation records, bracket structure and executed-source hashes. The exact rational stability intervals concern the linear surrogate only. Figures report each source/schedule condition; aggregate medians give equal weight to each of the three sources. The appendix retains the dispatch experiment separately from the retention results.
+
+Online Resource 1 is packaged as `ESM_1.zip`, matching the manuscript's supplementary-material caption. The editable main submission remains `submission-source.zip`. These are separate manuscript-source and experimental-supplement archives, not duplicated manuscript variants.
