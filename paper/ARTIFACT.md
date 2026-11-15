@@ -76,7 +76,7 @@ individual latencies. The dispatch deadlines are recalibrated on each host.
 
 Run `python3 scripts/offset_baseline.py` to reproduce the keyframe-distance baseline on the enumerated trace and the 768 additional irregular conditions.
 
-## MTAP long-video and keyframe-distance CPU comparison
+## Long-video and keyframe-distance CPU comparison
 
 The new experiment uses three original Perception Test sources (600 frames each)
 and a continuous 120-second prefix of Big Buck Bunny (2880 frames at 24 fps).
@@ -149,3 +149,7 @@ Run the same container command with `scripts/blocked_film.py /inputs
 `python3 scripts/blocked_summary.py` and `python3 scripts/blocked_text.py`. Run this pass serially after other decode
 experiments. Its seed is 1112, separate from the first pass. The original image,
 CPU affinity, memory limit, codec settings and 720-sample trace are unchanged.
+
+## Reuse and citation
+
+The root README maps research questions to the corresponding raw records and harnesses. `CITATION.cff` provides manuscript and artifact metadata. The manuscript is unpublished; do not cite MTAP as an accepted publication or assign an unissued DOI. Record the exact Git commit and input manifests when reusing results. Repeated timings on the same source are not independent video samples. Keep the initial film measurements and the bracketed follow-up separate, as their normalization and experimental order differ.

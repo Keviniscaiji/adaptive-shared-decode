@@ -1,10 +1,23 @@
 # Adaptive Shared Decode
 
-**When Does Sharing a Video Decode Pay Off? Waiting, Retention, and Sequential Replay**
+**Shared Video Decoding for Multi-Task Analytics: CPU Costs of Waiting, Retention, and Replay**
 
-A reproducible measurement study of software video supply. The study examines grouping delay, bounded pixel retention, keyframe dependencies, and measured CPU costs when multiple consumers process the same video.
+A reproducible measurement study of shared video decoding for multi-task analytics. The study examines grouping delay, bounded pixel retention, keyframe dependencies, and measured CPU costs when multiple consumers process the same video.
 
 [Manuscript](paper/manuscript.pdf) · [Submission source](paper/submission-source.zip) · [Experimental supplement](paper/supplementary.zip) · [Reproduction guide](paper/ARTIFACT.md)
+
+## What this study contributes
+
+The reusable result is a way to evaluate decode sharing: **cache hits, avoided frame outputs, and CPU savings measure different things**. The manuscript derives forward-only replay cost from the last cache miss, tests how indexed keyframe dependencies change retention choices, and measures where those choices stop predicting CPU cost. It studies fixed consumer pixels rather than trading analysis accuracy for speed.
+
+| Question | Evidence and reusable material | Boundary |
+|---|---|---|
+| Does waiting to share reduce completion time as well as CPU? | [Dispatch records](benchmarks/window-trials.json), [deadline follow-up](benchmarks/dispatch-guard.json), [harness](scripts/window_experiment.py) | Synthetic arrivals; calibrated deadlines are not guarantees |
+| Which misses determine sequential replay cost? | [Retention records](benchmarks/retention.json), [harness](scripts/retention.py), manuscript replay identity | Presentation-order outputs, not internal coded-picture work |
+| Does keyframe structure change policy rankings? | [Indexed trials](benchmarks/seek.json), [next-use trials](benchmarks/next-use.json), [distance baseline](scripts/offset_baseline.py) | Isolated rules, not complete competing systems |
+| Do output savings translate into CPU savings on longer inputs? | [Long-input records](benchmarks/long.json), [bracketed film records](benchmarks/blocked-film.json), [environment](benchmarks/long-environment.json) | Three natural sources and one film; shared host |
+
+Existing systems already share decode work and manage future frame needs. This study contributes controlled cost comparisons and reproducible counterexamples, not a priority claim for frame reuse or an optimal scheduler.
 
 ## Experiments
 
@@ -19,9 +32,16 @@ Output counts are not CPU time. Color conversion, seeking, policy overhead, and 
 
 ## Reproduction
 
+Start with the archived-data checks; these require only Python 3.10+ and do not download videos or run a decoder:
+
 ```sh
 python3 scripts/verify_long.py
 python3 scripts/verify_tables.py
+```
+
+To regenerate figures, tables, archives, and the manuscript:
+
+```sh
 python3 scripts/paper_figures.py
 python3 scripts/next_use_figure.py
 python3 scripts/long_summary.py
@@ -47,3 +67,17 @@ Verification and plotting use archived measurements; they do not rerun timed dec
 `paper/manuscript.tex` is the modular maintenance source. Packaging expands it into one main TeX file and includes the Springer class, bibliography style, and vector figures. Raw third-party videos are distributed by their original providers, not in this repository.
 
 Generative-AI assistance is disclosed in the manuscript's Methods section. Measurements come from executed trials, and modeled counts are distinguished from measurements.
+
+## Citation
+
+This is an unpublished research manuscript; no journal acceptance or DOI is claimed. GitHub citation metadata is provided in [CITATION.cff](CITATION.cff). Cite the manuscript when discussing its findings; when reusing measurements or code, also record the repository commit and the benchmark files used.
+
+```bibtex
+@unpublished{gong_shared_decode,
+  author = {Gong, Kaiwen and Zhang, Ruihao and Pang, Bo},
+  title = {Shared Video Decoding for Multi-Task Analytics: CPU Costs of Waiting, Retention, and Replay},
+  year = {2026},
+  note = {Unpublished research manuscript; accompanying code and measurements},
+  url = {https://github.com/Keviniscaiji/adaptive-shared-decode}
+}
+```

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript for its findings and record the exact commit when reusing code or measurements."
+type: software
+title: "Adaptive Shared Decode: Research Artifact"
+authors:
+  - family-names: Gong
+    given-names: Kaiwen
+  - family-names: Zhang
+    given-names: Ruihao
+  - family-names: Pang
+    given-names: Bo
+repository-code: "https://github.com/Keviniscaiji/adaptive-shared-decode"
+url: "https://github.com/Keviniscaiji/adaptive-shared-decode"
+abstract: "Code and per-trial measurements for a study of shared video decoding, bounded pixel retention, keyframe-aware replay, and measured CPU costs."
+keywords:
+  - shared video decoding
+  - multi-task video analytics
+  - frame caching
+  - reproducible measurement
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Gong
+      given-names: Kaiwen
+    - family-names: Zhang
+      given-names: Ruihao
+    - family-names: Pang
+      given-names: Bo
+  title: "Shared Video Decoding for Multi-Task Analytics: CPU Costs of Waiting, Retention, and Replay"
+  year: 2026
+  notes: "Unpublished research manuscript."
+  url: "https://github.com/Keviniscaiji/adaptive-shared-decode"
