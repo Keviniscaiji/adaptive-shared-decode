@@ -39,7 +39,7 @@ def main():
                 archive.write(path, path.relative_to(ROOT))
         for path in sorted((PAPER / 'figures').glob('*.pdf')):
             archive.write(path, path.relative_to(ROOT))
-        for name in ('README.md', 'CITATION.cff', 'paper/ARTIFACT.md'):
+        for name in ('README.md', 'CITATION.cff', 'paper/ARTIFACT.md', 'docs/frontier.md'):
             archive.write(ROOT / name, name)
 
     for path in (source, supplement):

@@ -1,6 +1,6 @@
 # Reproducing the manuscript
 
-The manuscript uses the Springer Nature journal template. Seven vector figures are generated from archived trial records. The canonical manuscript is `paper/manuscript.pdf`, built from `paper/manuscript.tex`.
+The manuscript uses the Springer Nature journal template. Eight vector figures are generated from archived trial records. The canonical manuscript is `paper/manuscript.pdf`, built from `paper/manuscript.tex`.
 
 ## Data and environment
 
@@ -153,3 +153,7 @@ CPU affinity, memory limit, codec settings and 720-sample trace are unchanged.
 ## Reuse and citation
 
 The root README maps research questions to the corresponding raw records and harnesses. `CITATION.cff` provides manuscript and artifact metadata. The manuscript is unpublished; do not cite MTAP as an accepted publication or assign an unissued DOI. Record the exact Git commit and input manifests when reusing results. Repeated timings on the same source are not independent video samples. Keep the initial film measurements and the bracketed follow-up separate, as their normalization and experimental order differ.
+
+## Exact offline references
+
+See `docs/frontier.md` for assumptions, proof, reproduction commands and related models. `benchmarks/frontier.json` and `benchmarks/weighted-frontier.json` contain synthetic output/surrogate experiments; `benchmarks/frontier-cpu.json` contains the separate single-source 1080p CPU pilot. Run `python3 scripts/verify_frontier.py` to reconcile the pilot's output counts and bracketed timing groups. Run the documented Linux container with `python scripts/frontier_cpu.py /inputs /output/frontier-cpu.json` to repeat the pilot. Its inputs are the unchanged long-input variants. The CPU pilot uses only the output-minimizing reference; weighted-planner CPU benefits have not been measured.

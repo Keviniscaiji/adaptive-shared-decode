@@ -19,6 +19,19 @@ The reusable result is a way to evaluate decode sharing: **cache hits, avoided f
 
 Existing systems already share decode work and manage future frame needs. This study contributes controlled cost comparisons and reproducible counterexamples, not a priority claim for frame reuse or an optimal scheduler.
 
+## Exact offline retention reference
+
+The [model and proof](docs/frontier.md) derive a GOP-suffix reduction for output minimization and delimit its assumptions. An exact weighted reference also accounts for a synthetic per-miss conversion penalty; it allows useful non-suffix hits. These are offline reference solutions, not production schedulers or CPU-optimal policies. Validation includes 300 exhaustive output cases, 800 exhaustive weighted cases, 900 output-comparison conditions, 160 synthetic-weight sensitivity conditions, and a separate one-source CPU pilot with ten pixel-validation runs and 36 bracketed timings. The manuscript reports all limitations and distinguishes this exploratory extension from the earlier measurements.
+
+```sh
+python3 scripts/frontier_experiment.py
+python3 scripts/weighted_frontier.py
+python3 scripts/verify_frontier.py
+python3 scripts/frontier_figure.py
+```
+
+The first two commands regenerate model records; the third checks archived pilot counts, and the fourth regenerates the figure. Real decoding uses `scripts/frontier_cpu.py` with the existing long-input Linux environment.
+
 ## Experiments
 
 - **Dispatch:** 105 FFmpeg trials and 42 follow-up trials with deadline/contention calibration.
