@@ -1,7 +1,7 @@
 """Exact nondominated output/miss pairs and conversion-weight stability intervals.
 
 This is classical multiobjective dynamic programming for the declared retention
-model. No priority claim for Pareto optimization or parametric sensitivity is made.
+model.
 """
 from bisect import bisect_right
 from fractions import Fraction

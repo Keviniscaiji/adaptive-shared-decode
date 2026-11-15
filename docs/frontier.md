@@ -1,6 +1,6 @@
 # Exact offline retention reference
 
-This extension investigates a narrower question than general shared decoding: how much presentation-output work can any feasible pixel-retention schedule avoid for a declared, ordered follower? It is an offline reference, not an online scheduler or a CPU optimum. Novelty relative to all prior literature is not established.
+This extension investigates a narrower question than general shared decoding: how much presentation-output work can any feasible pixel-retention schedule avoid for a declared, ordered follower? It is an offline reference, not an online scheduler or a CPU optimum.
 
 ## Model and suffix reduction
 
@@ -33,7 +33,7 @@ The real-decoder pilot is `scripts/frontier_cpu.py`. It uses one native 1080p so
 - [SAND](https://ina.kaist.ac.kr/projects/sand/): reuse of video preprocessing objects across training tasks. The current reference does not replace its view materialization or training scheduler.
 - [Rethinking Video Storage for AI Training](https://arxiv.org/html/2610.33079v1): sparse codec reconstruction and representation redesign. This work holds the encoded representation and reader behavior fixed and optimizes retained pixel lifetimes.
 
-These distinctions delimit the model. They do not certify priority for the suffix reduction or dynamic programming.
+These distinctions delimit the model.
 
 ## Conversion-aware extension
 
@@ -45,6 +45,6 @@ Run `python3 scripts/weighted_frontier.py` for 800 exhaustive case/weight checks
 
 `weighted_plan(..., conversion_weight=1/(n+1))` lexicographically minimizes outputs and then misses: even eliminating all n misses cannot compensate for one extra output. This is a calibration-free control, not a measured CPU optimum.
 
-`shared_decode.tradeoff.pareto_plan` computes nondominated (outputs, misses) pairs using integer multiobjective dynamic programming. For the lexicographic optimum (D0, M0), the largest nonnegative conversion-weight interval on which it remains surrogate-optimal ends at min((D-D0)/(M0-M)) over feasible pairs with fewer misses. If none exists, the interval is unbounded. The function returns an exact rational threshold, or null for an unbounded interval. At the endpoint another pair can tie; the threshold certifies optimal objective value, not uniqueness of retained frames. This is a standard parametric argument applied to the retention model, not a new general optimization theorem.
+`shared_decode.tradeoff.pareto_plan` computes nondominated (outputs, misses) pairs using integer multiobjective dynamic programming. For the lexicographic optimum (D0, M0), the largest nonnegative conversion-weight interval on which it remains surrogate-optimal ends at min((D-D0)/(M0-M)) over feasible pairs with fewer misses. If none exists, the interval is unbounded. The function returns an exact rational threshold, or null for an unbounded interval. At the endpoint another pair can tie; the threshold certifies optimal objective value, not uniqueness of retained frames. The interval follows from comparing the linear objectives of the feasible output--miss pairs.
 
 Independent unit tests enumerate feasible subsets, check the nondominated pairs, verify optimality below and at the threshold, and verify a strict competitor above a finite threshold. The certificate does not account for CPU-model error or unannounced schedule changes.

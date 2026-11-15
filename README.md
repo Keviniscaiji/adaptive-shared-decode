@@ -6,7 +6,7 @@ Exact offline references and real-decoder measurements for bounded pixel retenti
 
 [Manuscript](paper/manuscript.pdf) · [Submission source](paper/submission-source.zip) · [Experimental supplement](paper/ESM_1.zip) · [Reproduction guide](paper/ARTIFACT.md)
 
-## What this study contributes
+## Methods and measurements
 
 **A cache hit can avoid RGB conversion without shortening replay.** This artifact makes that distinction testable with exact offline references for a declared, ordered follower:
 
@@ -15,7 +15,7 @@ Exact offline references and real-decoder measurements for bounded pixel retenti
 - A lexicographic control minimizes misses among output-optimal schedules, separating tie-breaking gains from output/conversion trade-offs.
 - An exact output/miss frontier gives the conversion-weight interval over which that output-optimal pair remains optimal for the linear surrogate.
 
-The proofs and assumptions are in the manuscript and [reference guide](docs/frontier.md). These solvers are baselines for bounded frame-retention research, not online schedulers or certified CPU optimizers. Existing systems already share decoding and preprocessing; no priority claim is made for reuse itself.
+The proofs and assumptions are in the manuscript and [reference guide](docs/frontier.md). These solvers are baselines for bounded frame-retention research, not online schedulers or certified CPU optimizers.
 
 ## Use the exact references
 
