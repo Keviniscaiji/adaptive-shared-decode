@@ -31,3 +31,28 @@ Use the long-input preparation and Docker environment in `paper/ARTIFACT.md`, th
 All 288 comparison timings, 84 pixel validations and 12 calibration probes completed. `scripts/verify_calibrated.py` reconciles outputs, hits, source hashes, calibration arithmetic and all 36 blocks. No timing block was excluded. Calibration weights range from 0.470604 to 0.835515. The exact stability thresholds for (GOP, evaluation seed) are (8, 93001): 5; (8, 93002): 1; (48, 93001): 6; (48, 93002): 5. All weights lie strictly below their relevant threshold. The calibrated and lexicographic references select identical retained indices in all twelve conditions.
 
 Observed lexicographic CPU ratios to bracketed independent readers are 0.856922 and 0.882344 at GOP 8 and 48, after the specified hierarchical median reduction. The calibrated ratios are 0.858386 and 0.883140. Maximum anchor drift is 7.4587%; small differences between identical-decision policies should not be treated as significant improvements. The calibration probes cost 33.539676 process-CPU seconds in total. No CPU benefit from calibration, production speedup, or accelerator-utilization improvement is established.
+
+## Native Linux replication protocol (not yet executed)
+
+The archived results above were collected in a macOS-hosted VM. A physical-host replication is pending access to an authorized Linux machine; this protocol is not an experimental result.
+
+1. Use a dedicated physical Linux host or administrator-reserved cores. Record CPU model, architecture, kernel, NUMA and SMT topology, frequency governor, turbo policy, RAM and background load. `taskset` restricts affinity but does not exclude other tasks or interrupt work; document how cores and their SMT siblings are reserved. Do not change system-wide isolation or power settings on a shared host without its administrator.
+2. Use a separate checkout and Python environment on that host, with the same PyAV/FFmpeg versions where available. Record exact interpreter, package and linked-library versions; cross-architecture differences must remain explicit. Run directly on Linux rather than inside a VM. Use the identical six encoded assets and `variants.json`; the harness verifies their hashes. Preserve the archived VM records.
+3. From the repository root, run the unchanged harness with a host-specific output path, for example:
+
+   ```sh
+   taskset -c "$RESERVED_CPUS" python scripts/calibrated_cpu.py "$ENCODED_INPUTS" "$RUN_OUTPUT/calibrated-cpu-native.json"
+   ```
+
+   Set the three variables to the administrator-reserved CPU IDs, prepared input directory and an existing output directory. Keep the two decoder threads, capacity, seeds, calibration, 84 pixel validations and all 288 comparison timings unchanged. Record the actual memory limit; match 2 GiB with an administrator-provided cgroup if a matched-memory comparison is intended. Record CPU and memory cgroup settings, page-cache conditions and peak RSS. No system-wide cache flushing is required.
+4. Verify the new record without replacing archived measurements:
+
+   ```sh
+   python - "$RUN_OUTPUT/calibrated-cpu-native.json" <<'PYCODE'
+   import json, sys
+   from scripts.verify_calibrated import verify
+   verify(json.load(open(sys.argv[1])))
+   PYCODE
+   ```
+
+5. Report each source/schedule and the same hierarchical median reduction separately for the native host. Retain every timing block and report anchor drift and calibration cost. Compare within-host normalized ratios and policy rankings, with absolute times and environment metadata alongside them. Do not pool cross-host timings or interpret one additional host as a population confidence interval. A native-host run alone cannot isolate virtualization overhead from architecture, codec-library or frequency differences.
