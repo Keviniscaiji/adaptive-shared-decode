@@ -103,8 +103,11 @@ python3 scripts/long_summary.py
 python3 scripts/long_table.py
 python3 scripts/blocked_summary.py
 python3 scripts/blocked_text.py
-python3 scripts/package_paper.py
+python3 scripts/frontier_figure.py
+python3 scripts/calibrated_summary.py
+python3 scripts/calibrated_figure.py
 tectonic paper/manuscript.tex
+python3 scripts/package_paper.py
 ```
 
 Verification and plotting use archived measurements; they do not rerun timed decoding. Plotting requires NumPy and matplotlib. Real decoding uses the documented Linux image with pinned PyAV and NumPy versions. See [ARTIFACT.md](paper/ARTIFACT.md) for source downloads, hashes, encoding, resource limits, and execution commands. New timing runs require fresh interpretation of the generated tables and narrative.
@@ -131,7 +134,7 @@ Generative-AI assistance is disclosed in the manuscript's Methods section. Measu
 
 ## Citation
 
-This is an unpublished research manuscript; no journal acceptance or DOI is claimed. GitHub citation metadata is provided in [CITATION.cff](CITATION.cff). Cite the manuscript when discussing its findings; when reusing measurements or code, also record the repository commit and the benchmark files used.
+This is an unpublished research manuscript. GitHub citation metadata is provided in [CITATION.cff](CITATION.cff). Cite the manuscript when discussing its findings; when reusing measurements or code, also record the repository commit and the benchmark files used.
 
 ```bibtex
 @unpublished{gong_shared_decode,
